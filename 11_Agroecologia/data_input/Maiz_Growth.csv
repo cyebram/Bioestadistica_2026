@@ -1,0 +1,505 @@
+Num,Replica,Charola,Renglón,Columna,ID,Sowing_date,VE_date,M1_date,M1_student,M1_height_cm,M1_collar_leaves,M1_fungi,M2_date,M2_student,M2_height_cm,M2_collar_leaves,M2_fungi,M3_date,M3_student,M3_height_cm,M3_collar_leaves,M3_fungi
+1,R1,1,A,1,R1-1-A1,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,4,0,0,20261106,Huerta Luna Sofia De La Paz,16,0,0,20261113,Marquez De La Torre Axel Emmanuel,19.2,2,1
+2,R1,1,A,2,R1-1-A2,20261023,20261028,20261030,Ponce Rocillo Haggit Regina,4.1,0,0,20261106,Huerta Luna Sofia De La Paz,14.8,0,0,20261113,Marquez De La Torre Axel Emmanuel,18.2,1,1
+3,R1,1,A,3,R1-1-A3,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,3.5,0,0,20261106,Huerta Luna Sofia De La Paz,13.8,0,0,20261113,Marquez De La Torre Axel Emmanuel,18,2,0
+4,R1,1,A,4,R1-1-A4,20261023,20261028,20261030,Ponce Rocillo Haggit Regina,5.3,0,1,20261106,Huerta Luna Sofia De La Paz,15.9,0,1,20261113,Marquez De La Torre Axel Emmanuel,18.2,2,1
+5,R1,1,A,5,R1-1-A5,20261023,20261028,20261030,Ponce Rocillo Haggit Regina,5.2,0,1,20261106,Huerta Luna Sofia De La Paz,15.5,0,1,20261113,Marquez De La Torre Axel Emmanuel,19.5,2,1
+6,R1,1,A,6,R1-1-A6,20261023,20261028,20261030,Ponce Rocillo Haggit Regina,5,0,1,20261106,Huerta Luna Sofia De La Paz,16.4,1,1,20261113,Marquez De La Torre Axel Emmanuel,26.8,2,1
+7,R1,1,A,7,R1-1-A7,20261023,20261028,20261030,Ponce Rocillo Haggit Regina,5,0,0,20261106,Huerta Luna Sofia De La Paz,13.1,0,1,20261113,Marquez De La Torre Axel Emmanuel,18.5,1,1
+8,R1,1,B,1,R1-1-B1,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,4.7,0,1,20261106,Huerta Luna Sofia De La Paz,15.7,1,1,20261113,Marquez De La Torre Axel Emmanuel,21.9,2,1
+9,R1,1,B,2,R1-1-B2,20261023,20261028,20261030,Ponce Rocillo Haggit Regina,5.5,0,1,20261106,Huerta Luna Sofia De La Paz,22.2,1,1,20261113,Marquez De La Torre Axel Emmanuel,35.5,2,1
+10,R1,1,B,3,R1-1-B3,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,5,0,1,20261106,Huerta Luna Sofia De La Paz,14.8,1,1,20261113,Marquez De La Torre Axel Emmanuel,22.5,2,1
+11,R1,1,B,4,R1-1-B4,20261023,20261028,20261030,Ponce Rocillo Haggit Regina,5.7,0,1,20261106,Huerta Luna Sofia De La Paz,15.2,1,1,20261113,Marquez De La Torre Axel Emmanuel,20.7,1,1
+12,R1,1,B,5,R1-1-B5,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,5.5,0,1,20261106,Huerta Luna Sofia De La Paz,20,1,1,20261113,Marquez De La Torre Axel Emmanuel,38,2,1
+13,R1,1,B,6,R1-1-B6,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,6,0,1,20261106,Huerta Luna Sofia De La Paz,18.2,1,1,20261113,Marquez De La Torre Axel Emmanuel,30.5,2,1
+14,R1,1,B,7,R1-1-B7,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,4,0,1,20261106,Huerta Luna Sofia De La Paz,17,0,1,20261113,Marquez De La Torre Axel Emmanuel,23.2,2,1
+15,R1,1,C,1,R1-1-C1,20261023,20261030,20261030,Ponce Rocillo Haggit Regina,0.3,0,0,20261106,Huerta Luna Sofia De La Paz,15.7,0,1,20261113,Marquez De La Torre Axel Emmanuel,32.9,2,1
+16,R1,1,C,2,R1-1-C2,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,5.5,0,1,20261106,Huerta Luna Sofia De La Paz,18.3,1,1,20261113,Marquez De La Torre Axel Emmanuel,32.4,3,1
+17,R1,1,C,3,R1-1-C3,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,4.7,0,0,20261106,Huerta Luna Sofia De La Paz,16.4,1,1,20261113,Marquez De La Torre Axel Emmanuel,21.9,2,1
+18,R1,1,C,4,R1-1-C4,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,2,0,0,20261106,Huerta Luna Sofia De La Paz,12.1,1,1,20261113,Marquez De La Torre Axel Emmanuel,16.6,1,1
+19,R1,1,C,5,R1-1-C5,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,4.3,0,1,20261106,Huerta Luna Sofia De La Paz,17.3,1,1,20261113,Marquez De La Torre Axel Emmanuel,26.5,2,1
+20,R1,1,C,6,R1-1-C6,20261023,20261028,20261030,Ponce Rocillo Haggit Regina,6,0,1,20261106,Huerta Luna Sofia De La Paz,17.6,1,1,20261113,Marquez De La Torre Axel Emmanuel,25.2,2,1
+21,R1,1,C,7,R1-1-C7,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,5.3,0,0,20261106,Huerta Luna Sofia De La Paz,16.2,1,1,20261113,Marquez De La Torre Axel Emmanuel,21.6,1,1
+22,R1,2,D,1,R1-2-D1,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,5,0,1,20261106,Huerta Luna Sofia De La Paz,17.2,1,1,20261113,Marquez De La Torre Axel Emmanuel,25.8,2,1
+23,R1,2,D,2,R1-2-D2,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,4.2,0,1,20261106,Huerta Luna Sofia De La Paz,15.5,0,1,20261113,Marquez De La Torre Axel Emmanuel,18.9,2,1
+24,R1,2,D,3,R1-2-D3,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,4.9,0,1,20261106,Huerta Luna Sofia De La Paz,14.5,1,1,20261113,Marquez De La Torre Axel Emmanuel,18.8,2,1
+25,R1,2,D,4,R1-2-D4,20261023,20261028,20261030,Ponce Rocillo Haggit Regina,5.5,0,1,20261106,Huerta Luna Sofia De La Paz,18.3,1,1,20261113,Marquez De La Torre Axel Emmanuel,37.3,2,1
+26,R1,2,D,5,R1-2-D5,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,5.3,0,1,20261106,Huerta Luna Sofia De La Paz,17.6,1,1,20261113,Marquez De La Torre Axel Emmanuel,28.8,2,1
+27,R1,2,D,6,R1-2-D6,20261023,N,20261030,Ponce Rocillo Haggit Regina,NA,NA,1,20261106,Huerta Luna Sofia De La Paz,NA,NA,1,20261113,Marquez De La Torre Axel Emmanuel,NA,NA,1
+28,R1,2,D,7,R1-2-D7,20261023,20261028,20261030,Ponce Rocillo Haggit Regina,5.8,0,1,20261106,Huerta Luna Sofia De La Paz,17.4,1,1,20261113,Marquez De La Torre Axel Emmanuel,36.6,2,1
+29,R1,2,E,1,R1-2-E1,20261023,20261028,20261030,Ponce Rocillo Haggit Regina,5.5,0,1,20261106,Huerta Luna Sofia De La Paz,19.4,1,1,20261113,Marquez De La Torre Axel Emmanuel,34.3,2,1
+30,R1,2,E,2,R1-2-E2,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,3.9,0,1,20261106,Huerta Luna Sofia De La Paz,10,0,1,20261113,Marquez De La Torre Axel Emmanuel,18.8,1,1
+31,R1,2,E,3,R1-2-E3,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,4.3,0,1,20261106,Huerta Luna Sofia De La Paz,13.7,1,1,20261113,Marquez De La Torre Axel Emmanuel,30.6,2,1
+32,R1,2,E,4,R1-2-E4,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,5.1,0,1,20261106,Huerta Luna Sofia De La Paz,15.9,1,1,20261113,Marquez De La Torre Axel Emmanuel,26.4,2,1
+33,R1,2,E,5,R1-2-E5,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,4,0,0,20261106,Huerta Luna Sofia De La Paz,11,0,0,20261113,Marquez De La Torre Axel Emmanuel,15.3,2,0
+34,R1,2,E,6,R1-2-E6,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,4.1,0,1,20261106,Huerta Luna Sofia De La Paz,13,0,0,20261113,Marquez De La Torre Axel Emmanuel,16.8,1,1
+35,R1,2,E,7,R1-2-E7,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,5.5,0,1,20261106,Huerta Luna Sofia De La Paz,18.8,0,1,20261113,Marquez De La Torre Axel Emmanuel,26.7,1,1
+36,R1,2,F,1,R1-2-F1,20261023,20261028,20261030,Ponce Rocillo Haggit Regina,4.3,0,0,20261106,Huerta Luna Sofia De La Paz,15,0,0,20261113,Marquez De La Torre Axel Emmanuel,16.9,1,0
+37,R1,2,F,2,R1-2-F2,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,2.9,0,0,20261106,Huerta Luna Sofia De La Paz,12.2,0,1,20261113,Marquez De La Torre Axel Emmanuel,15.6,1,1
+38,R1,2,F,3,R1-2-F3,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,6.6,0,1,20261106,Huerta Luna Sofia De La Paz,19.1,1,1,20261113,Marquez De La Torre Axel Emmanuel,30.9,2,1
+39,R1,2,F,4,R1-2-F4,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,7.1,0,1,20261106,Huerta Luna Sofia De La Paz,19.5,1,1,20261113,Marquez De La Torre Axel Emmanuel,28.7,2,1
+40,R1,2,F,5,R1-2-F5,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,5,0,1,20261106,Huerta Luna Sofia De La Paz,14.7,0,1,20261113,Marquez De La Torre Axel Emmanuel,20,1,1
+41,R1,2,F,6,R1-2-F6,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,5.9,0,1,20261106,Huerta Luna Sofia De La Paz,16.7,1,1,20261113,Marquez De La Torre Axel Emmanuel,29.6,2,1
+42,R1,2,F,7,R1-2-F7,20261023,20261029,20261030,Ponce Rocillo Haggit Regina,4.7,0,0,20261106,Huerta Luna Sofia De La Paz,18.2,1,1,20261113,Marquez De La Torre Axel Emmanuel,29.7,2,0
+43,R1,3,G,1,R1-3-G1,20261023,20261029,20261030,Huerta Luna Sofia De La Paz,5.7,0,1,20261106,Salcedo Alferez Jessica Noemi,18,0,1,20261113,Diaz Jardinez Johan Danniel,20.9,1,1
+44,R1,3,G,2,R1-3-G2,20261023,20261029,20261030,Huerta Luna Sofia De La Paz,6.7,0,1,20261106,Salcedo Alferez Jessica Noemi,21.4,1,1,20261113,Diaz Jardinez Johan Danniel,35.5,2,1
+45,R1,3,G,3,R1-3-G3,20261023,20261030,20261030,Huerta Luna Sofia De La Paz,1.8,0,1,20261106,Salcedo Alferez Jessica Noemi,13,0,1,20261113,Diaz Jardinez Johan Danniel,26.1,2,1
+46,R1,3,G,4,R1-3-G4,20261023,20261029,20261030,Huerta Luna Sofia De La Paz,4.5,0,1,20261106,Salcedo Alferez Jessica Noemi,13.5,1,1,20261113,Diaz Jardinez Johan Danniel,20.3,1,1
+47,R1,3,G,5,R1-3-G5,20261023,20261029,20261030,Huerta Luna Sofia De La Paz,5.1,0,1,20261106,Salcedo Alferez Jessica Noemi,22.4,1,1,20261113,Diaz Jardinez Johan Danniel,37,2,1
+48,R1,3,G,6,R1-3-G6,20261023,20261029,20261030,Huerta Luna Sofia De La Paz,4.6,0,1,20261106,Salcedo Alferez Jessica Noemi,5.3,0,1,20261113,Diaz Jardinez Johan Danniel,16.2,2,1
+49,R1,3,G,7,R1-3-G7,20261023,20261029,20261030,Huerta Luna Sofia De La Paz,4.6,0,0,20261106,Salcedo Alferez Jessica Noemi,14.3,0,0,20261113,Diaz Jardinez Johan Danniel,15.1,1,0
+50,R1,3,H,1,R1-3-H1,20261023,20261029,20261030,Huerta Luna Sofia De La Paz,4,0,1,20261106,Salcedo Alferez Jessica Noemi,14.9,0,1,20261113,Diaz Jardinez Johan Danniel,17.2,1,1
+51,R1,3,H,2,R1-3-H2,20261023,20261029,20261030,Huerta Luna Sofia De La Paz,4.5,0,0,20261106,Salcedo Alferez Jessica Noemi,14.1,0,0,20261113,Diaz Jardinez Johan Danniel,16.6,1,0
+52,R1,3,H,3,R1-3-H3,20261023,20261028,20261030,Huerta Luna Sofia De La Paz,5.3,0,1,20261106,Salcedo Alferez Jessica Noemi,17.2,1,0,20261113,Diaz Jardinez Johan Danniel,23.4,2,0
+53,R1,3,H,4,R1-3-H4,20261023,20261029,20261030,Huerta Luna Sofia De La Paz,4.1,0,1,20261106,Salcedo Alferez Jessica Noemi,10.7,0,0,20261113,Diaz Jardinez Johan Danniel,19.5,2,1
+54,R1,3,H,5,R1-3-H5,20261023,20261029,20261030,Huerta Luna Sofia De La Paz,6.2,0,1,20261106,Salcedo Alferez Jessica Noemi,20,1,0,20261113,Diaz Jardinez Johan Danniel,30.9,2,1
+55,R1,3,H,6,R1-3-H6,20261023,N,20261030,Huerta Luna Sofia De La Paz,NA,NA,0,20261106,Salcedo Alferez Jessica Noemi,NA,NA,0,20261113,Diaz Jardinez Johan Danniel,NA,NA,0
+56,R1,3,H,7,R1-3-H7,20261023,20261029,20261030,Huerta Luna Sofia De La Paz,6.1,0,1,20261106,Salcedo Alferez Jessica Noemi,17.8,0,1,20261113,Diaz Jardinez Johan Danniel,22.5,1,1
+57,R1,3,I,1,R1-3-I1,20261023,20261029,20261030,Huerta Luna Sofia De La Paz,5,0,1,20261106,Salcedo Alferez Jessica Noemi,18.3,1,1,20261113,Diaz Jardinez Johan Danniel,28.1,2,1
+58,R1,3,I,2,R1-3-I2,20261023,20261028,20261030,Huerta Luna Sofia De La Paz,6,0,1,20261106,Salcedo Alferez Jessica Noemi,18.2,1,1,20261113,Diaz Jardinez Johan Danniel,31.7,2,1
+59,R1,3,I,3,R1-3-I3,20261023,20261029,20261030,Huerta Luna Sofia De La Paz,6.8,0,1,20261106,Salcedo Alferez Jessica Noemi,18.2,1,1,20261113,Diaz Jardinez Johan Danniel,23,1,1
+60,R1,3,I,4,R1-3-I4,20261023,20261028,20261030,Huerta Luna Sofia De La Paz,5,0,1,20261106,Salcedo Alferez Jessica Noemi,17.8,1,1,20261113,Diaz Jardinez Johan Danniel,29.3,2,1
+61,R1,3,I,5,R1-3-I5,20261023,20261029,20261030,Huerta Luna Sofia De La Paz,4,0,1,20261106,Salcedo Alferez Jessica Noemi,16.3,0,1,20261113,Diaz Jardinez Johan Danniel,24.4,2,1
+62,R1,3,I,6,R1-3-I6,20261023,20261029,20261030,Huerta Luna Sofia De La Paz,4.5,0,1,20261106,Salcedo Alferez Jessica Noemi,13.1,0,1,20261113,Diaz Jardinez Johan Danniel,25.2,1,1
+63,R1,3,I,7,R1-3-I7,20261023,20261028,20261030,Huerta Luna Sofia De La Paz,7.1,0,1,20261106,Salcedo Alferez Jessica Noemi,30.1,1,1,20261113,Diaz Jardinez Johan Danniel,39.7,2,1
+64,R1,4,J,1,R1-4-J1,20261023,20261028,20261030,Huerta Luna Sofia De La Paz,4.5,0,1,20261106,Salcedo Alferez Jessica Noemi,15.5,1,1,20261113,Diaz Jardinez Johan Danniel,29.5,2,1
+65,R1,4,J,2,R1-4-J2,20261023,20261029,20261030,Huerta Luna Sofia De La Paz,4.2,0,1,20261106,Salcedo Alferez Jessica Noemi,16.5,0,0,20261113,Diaz Jardinez Johan Danniel,21.4,1,0
+66,R1,4,J,3,R1-4-J3,20261023,20261030,20261030,Huerta Luna Sofia De La Paz,0.6,0,1,20261106,Salcedo Alferez Jessica Noemi,10.3,0,1,20261113,Diaz Jardinez Johan Danniel,17.5,1,1
+67,R1,4,J,4,R1-4-J4,20261023,20261029,20261030,Huerta Luna Sofia De La Paz,3.8,0,1,20261106,Salcedo Alferez Jessica Noemi,13.5,0,1,20261113,Diaz Jardinez Johan Danniel,20.4,2,1
+68,R1,4,J,5,R1-4-J5,20261023,20261029,20261030,Huerta Luna Sofia De La Paz,3.5,0,1,20261106,Salcedo Alferez Jessica Noemi,15.5,0,1,20261113,Diaz Jardinez Johan Danniel,17.7,0,1
+69,R1,4,J,6,R1-4-J6,20261023,20261029,20261030,Huerta Luna Sofia De La Paz,3.8,0,1,20261106,Salcedo Alferez Jessica Noemi,13.3,0,1,20261113,Diaz Jardinez Johan Danniel,17.6,2,1
+70,R1,4,J,7,R1-4-J7,20261023,20261029,20261030,Huerta Luna Sofia De La Paz,4.2,0,1,20261106,Salcedo Alferez Jessica Noemi,19.4,0,1,20261113,Diaz Jardinez Johan Danniel,26.5,1,1
+71,R1,4,K,1,R1-4-K1,20261023,20261029,20261030,Huerta Luna Sofia De La Paz,3.5,0,1,20261106,Salcedo Alferez Jessica Noemi,17.5,1,0,20261113,Diaz Jardinez Johan Danniel,27.6,2,1
+72,R1,4,K,2,R1-4-K2,20261023,20261028,20261030,Huerta Luna Sofia De La Paz,6.3,0,1,20261106,Salcedo Alferez Jessica Noemi,16.7,1,1,20261113,Diaz Jardinez Johan Danniel,23.5,2,1
+73,R1,4,K,3,R1-4-K3,20261023,20261030,20261030,Huerta Luna Sofia De La Paz,1.2,0,1,20261106,Salcedo Alferez Jessica Noemi,13.5,0,1,20261113,Diaz Jardinez Johan Danniel,30.3,2,1
+74,R1,4,K,4,R1-4-K4,20261023,N,20261030,Huerta Luna Sofia De La Paz,NA,NA,1,20261106,Salcedo Alferez Jessica Noemi,NA,NA,1,20261113,Diaz Jardinez Johan Danniel,NA,NA,1
+75,R1,4,K,5,R1-4-K5,20261023,20261028,20261030,Huerta Luna Sofia De La Paz,5.5,0,1,20261106,Salcedo Alferez Jessica Noemi,15.7,1,1,20261113,Diaz Jardinez Johan Danniel,21.1,2,1
+76,R1,4,K,6,R1-4-K6,20261023,20261028,20261030,Huerta Luna Sofia De La Paz,5.9,0,1,20261106,Salcedo Alferez Jessica Noemi,17.5,1,1,20261113,Diaz Jardinez Johan Danniel,30.7,3,1
+77,R1,4,K,7,R1-4-K7,20261023,N,20261030,Huerta Luna Sofia De La Paz,NA,NA,1,20261106,Salcedo Alferez Jessica Noemi,NA,NA,1,20261113,Diaz Jardinez Johan Danniel,NA,NA,1
+78,R1,4,L,1,R1-4-L1,20261023,20261030,20261030,Huerta Luna Sofia De La Paz,2.5,0,1,20261106,Salcedo Alferez Jessica Noemi,12.9,0,1,20261113,Diaz Jardinez Johan Danniel,18.3,1,1
+79,R1,4,L,2,R1-4-L2,20261023,20261029,20261030,Huerta Luna Sofia De La Paz,5.1,0,1,20261106,Salcedo Alferez Jessica Noemi,15.4,1,1,20261113,Diaz Jardinez Johan Danniel,23.2,2,1
+80,R1,4,L,3,R1-4-L3,20261023,20261028,20261030,Huerta Luna Sofia De La Paz,7,0,1,20261106,Salcedo Alferez Jessica Noemi,25.7,1,1,20261113,Diaz Jardinez Johan Danniel,39.1,3,1
+81,R1,4,L,4,R1-4-L4,20261023,20261028,20261030,Huerta Luna Sofia De La Paz,5.2,0,0,20261106,Salcedo Alferez Jessica Noemi,16.5,1,0,20261113,Diaz Jardinez Johan Danniel,22.5,1,0
+82,R1,4,L,5,R1-4-L5,20261023,N,20261030,Huerta Luna Sofia De La Paz,NA,NA,0,20261106,Salcedo Alferez Jessica Noemi,NA,NA,0,20261113,Diaz Jardinez Johan Danniel,NA,NA,1
+83,R1,4,L,6,R1-4-L6,20261023,N,20261030,Huerta Luna Sofia De La Paz,NA,NA,0,20261106,Salcedo Alferez Jessica Noemi,NA,NA,0,20261113,Diaz Jardinez Johan Danniel,NA,NA,0
+84,R1,4,L,7,R1-4-L7,20261023,N,20261030,Huerta Luna Sofia De La Paz,NA,NA,0,20261106,Salcedo Alferez Jessica Noemi,NA,NA,0,20261113,Diaz Jardinez Johan Danniel,NA,NA,0
+85,R2,1,A,1,R2-1-A1,20261023,N,20261030,Diaz Jardinez Johan Danniel,NA,NA,0,20261106,Bravo Esparza Jessica Gabriela,NA,NA,0,20261113,Ramirez Mendoza Juan Carlos,NA,NA,0
+86,R2,1,A,2,R2-1-A2,20261023,20261028,20261030,Diaz Jardinez Johan Danniel,3.9,0,1,20261106,Bravo Esparza Jessica Gabriela,16.8,1,0,20261113,Ramirez Mendoza Juan Carlos,21.5,2,0
+87,R2,1,A,3,R2-1-A3,20261023,20261031,20261030,Diaz Jardinez Johan Danniel,NA,NA,1,20261106,Bravo Esparza Jessica Gabriela,12.5,0,1,20261113,Ramirez Mendoza Juan Carlos,27.2,1,0
+88,R2,1,A,4,R2-1-A4,20261023,20261029,20261030,Diaz Jardinez Johan Danniel,3.9,0,1,20261106,Bravo Esparza Jessica Gabriela,15.5,0,1,20261113,Ramirez Mendoza Juan Carlos,19,2,0
+89,R2,1,A,5,R2-1-A5,20261023,20261031,20261030,Diaz Jardinez Johan Danniel,NA,NA,1,20261106,Bravo Esparza Jessica Gabriela,13.4,0,1,20261113,Ramirez Mendoza Juan Carlos,20,1,0
+90,R2,1,A,6,R2-1-A6,20261023,20261031,20261030,Diaz Jardinez Johan Danniel,NA,NA,1,20261106,Bravo Esparza Jessica Gabriela,11,0,0,20261113,Ramirez Mendoza Juan Carlos,21.4,1,0
+91,R2,1,A,7,R2-1-A7,20261023,20261101,20261030,Diaz Jardinez Johan Danniel,NA,NA,1,20261106,Bravo Esparza Jessica Gabriela,8.2,0,1,20261113,Ramirez Mendoza Juan Carlos,20.1,1,0
+92,R2,1,B,1,R2-1-B1,20261023,20261028,20261030,Diaz Jardinez Johan Danniel,5.1,0,1,20261106,Bravo Esparza Jessica Gabriela,16.9,1,1,20261113,Ramirez Mendoza Juan Carlos,23.1,2,1
+93,R2,1,B,2,R2-1-B2,20261023,20261028,20261030,Diaz Jardinez Johan Danniel,6.8,0,1,20261106,Bravo Esparza Jessica Gabriela,21.7,1,1,20261113,Ramirez Mendoza Juan Carlos,38,2,1
+94,R2,1,B,3,R2-1-B3,20261023,20261028,20261030,Diaz Jardinez Johan Danniel,4.3,0,1,20261106,Bravo Esparza Jessica Gabriela,16.9,1,1,20261113,Ramirez Mendoza Juan Carlos,25.6,2,1
+95,R2,1,B,4,R2-1-B4,20261023,N,20261030,Diaz Jardinez Johan Danniel,NA,NA,1,20261106,Bravo Esparza Jessica Gabriela,NA,NA,1,20261113,Ramirez Mendoza Juan Carlos,NA,NA,1
+96,R2,1,B,5,R2-1-B5,20261023,20261029,20261030,Diaz Jardinez Johan Danniel,3.8,0,1,20261106,Bravo Esparza Jessica Gabriela,21.9,1,1,20261113,Ramirez Mendoza Juan Carlos,42.5,2,1
+97,R2,1,B,6,R2-1-B6,20261023,20261029,20261030,Diaz Jardinez Johan Danniel,2.7,0,1,20261106,Bravo Esparza Jessica Gabriela,18.9,1,1,20261113,Ramirez Mendoza Juan Carlos,34.5,2,1
+98,R2,1,B,7,R2-1-B7,20261023,20261029,20261030,Diaz Jardinez Johan Danniel,4,0,1,20261106,Bravo Esparza Jessica Gabriela,14.4,0,1,20261113,Ramirez Mendoza Juan Carlos,17.2,2,1
+99,R2,1,C,1,R2-1-C1,20261023,20261028,20261030,Diaz Jardinez Johan Danniel,7.2,0,1,20261106,Bravo Esparza Jessica Gabriela,28.1,1,1,20261113,Ramirez Mendoza Juan Carlos,44.4,2,1
+100,R2,1,C,2,R2-1-C2,20261023,20261028,20261030,Diaz Jardinez Johan Danniel,6.9,0,1,20261106,Bravo Esparza Jessica Gabriela,24.7,1,1,20261113,Ramirez Mendoza Juan Carlos,43.2,2,1
+101,R2,1,C,3,R2-1-C3,20261023,20261030,20261030,Diaz Jardinez Johan Danniel,0.1,0,0,20261106,Bravo Esparza Jessica Gabriela,10.3,0,0,20261113,Ramirez Mendoza Juan Carlos,17.6,1,0
+102,R2,1,C,4,R2-1-C4,20261023,20261028,20261030,Diaz Jardinez Johan Danniel,3.6,0,1,20261106,Bravo Esparza Jessica Gabriela,12.7,0,0,20261113,Ramirez Mendoza Juan Carlos,16.5,1,1
+103,R2,1,C,5,R2-1-C5,20261023,20261031,20261030,Diaz Jardinez Johan Danniel,NA,NA,1,20261106,Bravo Esparza Jessica Gabriela,14.2,0,0,20261113,Ramirez Mendoza Juan Carlos,30,1,0
+104,R2,1,C,6,R2-1-C6,20261023,20261030,20261030,Diaz Jardinez Johan Danniel,1.7,0,1,20261106,Bravo Esparza Jessica Gabriela,16,0,0,20261113,Ramirez Mendoza Juan Carlos,25.9,2,0
+105,R2,1,C,7,R2-1-C7,20261023,20261029,20261030,Diaz Jardinez Johan Danniel,3.7,0,1,20261106,Bravo Esparza Jessica Gabriela,15.1,0,0,20261113,Ramirez Mendoza Juan Carlos,19,1,0
+106,R2,2,D,1,R2-2-D1,20261023,20261031,20261030,Diaz Jardinez Johan Danniel,NA,NA,1,20261106,Bravo Esparza Jessica Gabriela,12.6,0,1,20261113,Ramirez Mendoza Juan Carlos,29.9,2,1
+107,R2,2,D,2,R2-2-D2,20261023,20261029,20261030,Diaz Jardinez Johan Danniel,4.5,0,1,20261106,Bravo Esparza Jessica Gabriela,17.2,1,1,20261113,Ramirez Mendoza Juan Carlos,24.5,2,0
+108,R2,2,D,3,R2-2-D3,20261023,20261029,20261030,Diaz Jardinez Johan Danniel,3.9,0,1,20261106,Bravo Esparza Jessica Gabriela,15.3,1,1,20261113,Ramirez Mendoza Juan Carlos,20.4,2,1
+109,R2,2,D,4,R2-2-D4,20261023,20261029,20261030,Diaz Jardinez Johan Danniel,5,0,1,20261106,Bravo Esparza Jessica Gabriela,22,1,1,20261113,Ramirez Mendoza Juan Carlos,42.2,3,0
+110,R2,2,D,5,R2-2-D5,20261023,20261029,20261030,Diaz Jardinez Johan Danniel,4.5,0,1,20261106,Bravo Esparza Jessica Gabriela,19.7,1,1,20261113,Ramirez Mendoza Juan Carlos,34,2,0
+111,R2,2,D,6,R2-2-D6,20261023,20261029,20261030,Diaz Jardinez Johan Danniel,3.4,0,1,20261106,Bravo Esparza Jessica Gabriela,12.9,0,1,20261113,Ramirez Mendoza Juan Carlos,15.8,1,1
+112,R2,2,D,7,R2-2-D7,20261023,20261029,20261030,Diaz Jardinez Johan Danniel,3.7,0,1,20261106,Bravo Esparza Jessica Gabriela,14.6,1,1,20261113,Ramirez Mendoza Juan Carlos,30.2,2,1
+113,R2,2,E,1,R2-2-E1,20261023,20261028,20261030,Diaz Jardinez Johan Danniel,5.9,0,1,20261106,Bravo Esparza Jessica Gabriela,18.8,1,1,20261113,Ramirez Mendoza Juan Carlos,31,2,1
+114,R2,2,E,2,R2-2-E2,20261023,20261029,20261030,Diaz Jardinez Johan Danniel,3.1,0,1,20261106,Bravo Esparza Jessica Gabriela,13.7,1,1,20261113,Ramirez Mendoza Juan Carlos,19.5,2,1
+115,R2,2,E,3,R2-2-E3,20261023,20261029,20261030,Diaz Jardinez Johan Danniel,6,0,1,20261106,Bravo Esparza Jessica Gabriela,24.8,1,1,20261113,Ramirez Mendoza Juan Carlos,41.5,2,1
+116,R2,2,E,4,R2-2-E4,20261023,20261029,20261030,Diaz Jardinez Johan Danniel,4.4,0,1,20261106,Bravo Esparza Jessica Gabriela,16.9,1,1,20261113,Ramirez Mendoza Juan Carlos,31,2,1
+117,R2,2,E,5,R2-2-E5,20261023,20261029,20261030,Diaz Jardinez Johan Danniel,3.2,0,0,20261106,Bravo Esparza Jessica Gabriela,12.8,0,0,20261113,Ramirez Mendoza Juan Carlos,15.2,0,0
+118,R2,2,E,6,R2-2-E6,20261023,20261029,20261030,Diaz Jardinez Johan Danniel,3,0,1,20261106,Bravo Esparza Jessica Gabriela,16.5,0,0,20261113,Ramirez Mendoza Juan Carlos,17.2,1,0
+119,R2,2,E,7,R2-2-E7,20261023,20261029,20261030,Diaz Jardinez Johan Danniel,3.5,0,1,20261106,Bravo Esparza Jessica Gabriela,16.2,1,1,20261113,Ramirez Mendoza Juan Carlos,24.4,2,1
+120,R2,2,F,1,R2-2-F1,20261023,20261029,20261030,Diaz Jardinez Johan Danniel,5.2,0,0,20261106,Bravo Esparza Jessica Gabriela,19,1,0,20261113,Ramirez Mendoza Juan Carlos,23,1,0
+121,R2,2,F,2,R2-2-F2,20261023,20261029,20261030,Diaz Jardinez Johan Danniel,3.2,0,1,20261106,Bravo Esparza Jessica Gabriela,12.3,1,1,20261113,Ramirez Mendoza Juan Carlos,18.2,2,1
+122,R2,2,F,3,R2-2-F3,20261023,20261029,20261030,Diaz Jardinez Johan Danniel,4.1,0,1,20261106,Bravo Esparza Jessica Gabriela,16.6,1,1,20261113,Ramirez Mendoza Juan Carlos,24.8,2,1
+123,R2,2,F,4,R2-2-F4,20261023,20261028,20261030,Diaz Jardinez Johan Danniel,3.5,0,1,20261106,Bravo Esparza Jessica Gabriela,14.1,1,1,20261113,Ramirez Mendoza Juan Carlos,19.6,2,1
+124,R2,2,F,5,R2-2-F5,20261023,20261028,20261030,Diaz Jardinez Johan Danniel,4.8,0,1,20261106,Bravo Esparza Jessica Gabriela,13.5,0,1,20261113,Ramirez Mendoza Juan Carlos,13.7,2,1
+125,R2,2,F,6,R2-2-F6,20261023,20261029,20261030,Diaz Jardinez Johan Danniel,4.5,0,1,20261106,Bravo Esparza Jessica Gabriela,22.2,1,1,20261113,Ramirez Mendoza Juan Carlos,36.8,2,0
+126,R2,2,F,7,R2-2-F7,20261023,20261029,20261030,Diaz Jardinez Johan Danniel,4.8,0,1,20261106,Bravo Esparza Jessica Gabriela,22.9,1,1,20261113,Ramirez Mendoza Juan Carlos,35.3,2,0
+127,R2,3,G,1,R2-3-G1,20261023,20261029,20261030,Rodriguez Rodriguez Christian De Jesus,4.2,0,1,20261106,Ramirez Mendoza Juan Carlos,17.8,0,1,20261113,Gutierrez Marquez Elisa Paulina,20.2,1,1
+128,R2,3,G,2,R2-3-G2,20261023,20261030,20261030,Rodriguez Rodriguez Christian De Jesus,2.9,0,1,20261106,Ramirez Mendoza Juan Carlos,18,1,1,20261113,Gutierrez Marquez Elisa Paulina,27.7,2,1
+129,R2,3,G,3,R2-3-G3,20261023,20261029,20261030,Rodriguez Rodriguez Christian De Jesus,4.3,0,1,20261106,Ramirez Mendoza Juan Carlos,22.3,1,1,20261113,Gutierrez Marquez Elisa Paulina,36.9,2,1
+130,R2,3,G,4,R2-3-G4,20261023,20261030,20261030,Rodriguez Rodriguez Christian De Jesus,1.9,0,1,20261106,Ramirez Mendoza Juan Carlos,11.8,0,1,20261113,Gutierrez Marquez Elisa Paulina,17,2,1
+131,R2,3,G,5,R2-3-G5,20261023,20261029,20261030,Rodriguez Rodriguez Christian De Jesus,3.1,0,0,20261106,Ramirez Mendoza Juan Carlos,23,1,1,20261113,Gutierrez Marquez Elisa Paulina,41.1,2,1
+132,R2,3,G,6,R2-3-G6,20261023,20261030,20261030,Rodriguez Rodriguez Christian De Jesus,2,0,1,20261106,Ramirez Mendoza Juan Carlos,11,0,1,20261113,Gutierrez Marquez Elisa Paulina,26.7,2,1
+133,R2,3,G,7,R2-3-G7,20261023,20261028,20261030,Rodriguez Rodriguez Christian De Jesus,5.6,0,0,20261106,Ramirez Mendoza Juan Carlos,16.1,0,0,20261113,Gutierrez Marquez Elisa Paulina,19.1,2,0
+134,R2,3,H,1,R2-3-H1,20261023,20261101,20261030,Rodriguez Rodriguez Christian De Jesus,NA,0,1,20261106,Ramirez Mendoza Juan Carlos,5,0,1,20261113,Gutierrez Marquez Elisa Paulina,15.2,0,1
+135,R2,3,H,2,R2-3-H2,20261023,20261029,20261030,Rodriguez Rodriguez Christian De Jesus,3.9,0,1,20261106,Ramirez Mendoza Juan Carlos,17.1,0,0,20261113,Gutierrez Marquez Elisa Paulina,24.1,2,0
+136,R2,3,H,3,R2-3-H3,20261023,20261028,20261030,Rodriguez Rodriguez Christian De Jesus,5,0,1,20261106,Ramirez Mendoza Juan Carlos,14.8,1,1,20261113,Gutierrez Marquez Elisa Paulina,18.8,2,0
+137,R2,3,H,4,R2-3-H4,20261023,20261029,20261030,Rodriguez Rodriguez Christian De Jesus,4.6,0,1,20261106,Ramirez Mendoza Juan Carlos,15.4,0,1,20261113,Gutierrez Marquez Elisa Paulina,18.6,2,1
+138,R2,3,H,5,R2-3-H5,20261023,20261028,20261030,Rodriguez Rodriguez Christian De Jesus,5.3,0,1,20261106,Ramirez Mendoza Juan Carlos,20.1,1,1,20261113,Gutierrez Marquez Elisa Paulina,28.1,2,1
+139,R2,3,H,6,R2-3-H6,20261023,20261029,20261030,Rodriguez Rodriguez Christian De Jesus,6.6,0,1,20261106,Ramirez Mendoza Juan Carlos,20,1,1,20261113,Gutierrez Marquez Elisa Paulina,28.5,2,1
+140,R2,3,H,7,R2-3-H7,20261023,20261029,20261030,Rodriguez Rodriguez Christian De Jesus,4.8,0,1,20261106,Ramirez Mendoza Juan Carlos,14.1,0,1,20261113,Gutierrez Marquez Elisa Paulina,15.6,2,1
+141,R2,3,I,1,R2-3-I1,20261023,20261029,20261030,Rodriguez Rodriguez Christian De Jesus,4.5,0,1,20261106,Ramirez Mendoza Juan Carlos,18.5,0,1,20261113,Gutierrez Marquez Elisa Paulina,24,2,1
+142,R2,3,I,2,R2-3-I2,20261023,N,20261030,Rodriguez Rodriguez Christian De Jesus,NA,0,1,20261106,Ramirez Mendoza Juan Carlos,NA,NA,1,20261113,Gutierrez Marquez Elisa Paulina,NA,NA,1
+143,R2,3,I,3,R2-3-I3,20261023,20261029,20261030,Rodriguez Rodriguez Christian De Jesus,5,0,1,20261106,Ramirez Mendoza Juan Carlos,19.7,1,1,20261113,Gutierrez Marquez Elisa Paulina,25.1,1,1
+144,R2,3,I,4,R2-3-I4,20261023,20261029,20261030,Rodriguez Rodriguez Christian De Jesus,4.6,0,1,20261106,Ramirez Mendoza Juan Carlos,16.6,1,1,20261113,Gutierrez Marquez Elisa Paulina,27.5,2,1
+145,R2,3,I,5,R2-3-I5,20261023,20261028,20261030,Rodriguez Rodriguez Christian De Jesus,7.5,0,1,20261106,Ramirez Mendoza Juan Carlos,19.5,1,1,20261113,Gutierrez Marquez Elisa Paulina,31.3,2,1
+146,R2,3,I,6,R2-3-I6,20261023,20261029,20261030,Rodriguez Rodriguez Christian De Jesus,3.8,0,1,20261106,Ramirez Mendoza Juan Carlos,14.1,0,1,20261113,Gutierrez Marquez Elisa Paulina,19,2,1
+147,R2,3,I,7,R2-3-I7,20261023,20261029,20261030,Rodriguez Rodriguez Christian De Jesus,4.7,0,1,20261106,Ramirez Mendoza Juan Carlos,16.9,1,1,20261113,Gutierrez Marquez Elisa Paulina,28.2,2,1
+148,R2,4,J,1,R2-4-J1,20261023,20261029,20261030,Rodriguez Rodriguez Christian De Jesus,3.4,0,1,20261106,Ramirez Mendoza Juan Carlos,15,1,1,20261113,Gutierrez Marquez Elisa Paulina,26.8,2,1
+149,R2,4,J,2,R2-4-J2,20261023,20261028,20261030,Rodriguez Rodriguez Christian De Jesus,3.9,0,0,20261106,Ramirez Mendoza Juan Carlos,17.6,1,0,20261113,Gutierrez Marquez Elisa Paulina,21.6,2,0
+150,R2,4,J,3,R2-4-J3,20261023,20261029,20261030,Rodriguez Rodriguez Christian De Jesus,5.1,0,1,20261106,Ramirez Mendoza Juan Carlos,22.1,1,1,20261113,Gutierrez Marquez Elisa Paulina,28.9,2,1
+151,R2,4,J,4,R2-4-J4,20261023,N,20261030,Rodriguez Rodriguez Christian De Jesus,NA,0,1,20261106,Ramirez Mendoza Juan Carlos,NA,NA,1,20261113,Gutierrez Marquez Elisa Paulina,NA,NA,0
+152,R2,4,J,5,R2-4-J5,20261023,20261028,20261030,Rodriguez Rodriguez Christian De Jesus,5.1,0,1,20261106,Ramirez Mendoza Juan Carlos,13,0,1,20261113,Gutierrez Marquez Elisa Paulina,27.6,2,0
+153,R2,4,J,6,R2-4-J6,20261023,20261029,20261030,Rodriguez Rodriguez Christian De Jesus,4,0,1,20261106,Ramirez Mendoza Juan Carlos,17.6,1,1,20261113,Gutierrez Marquez Elisa Paulina,22.4,2,1
+154,R2,4,J,7,R2-4-J7,20261023,20261028,20261030,Rodriguez Rodriguez Christian De Jesus,7.1,0,1,20261106,Ramirez Mendoza Juan Carlos,17,0,0,20261113,Gutierrez Marquez Elisa Paulina,20,2,0
+155,R2,4,K,1,R2-4-K1,20261023,20261029,20261030,Rodriguez Rodriguez Christian De Jesus,3.9,0,1,20261106,Ramirez Mendoza Juan Carlos,13.1,1,1,20261113,Gutierrez Marquez Elisa Paulina,17,2,0
+156,R2,4,K,2,R2-4-K2,20261023,20261028,20261030,Rodriguez Rodriguez Christian De Jesus,5.7,0,1,20261106,Ramirez Mendoza Juan Carlos,16.9,0,1,20261113,Gutierrez Marquez Elisa Paulina,18.8,2,1
+157,R2,4,K,3,R2-4-K3,20261023,N,20261030,Rodriguez Rodriguez Christian De Jesus,NA,0,1,20261106,Ramirez Mendoza Juan Carlos,NA,NA,1,20261113,Gutierrez Marquez Elisa Paulina,NA,NA,1
+158,R2,4,K,4,R2-4-K4,20261023,20261029,20261030,Rodriguez Rodriguez Christian De Jesus,6.1,0,1,20261106,Ramirez Mendoza Juan Carlos,16.4,1,0,20261113,Gutierrez Marquez Elisa Paulina,22.5,2,0
+159,R2,4,K,5,R2-4-K5,20261023,20261031,20261030,Rodriguez Rodriguez Christian De Jesus,NA,0,1,20261106,Ramirez Mendoza Juan Carlos,12.1,0,1,20261113,Gutierrez Marquez Elisa Paulina,20.2,2,1
+160,R2,4,K,6,R2-4-K6,20261023,20261028,20261030,Rodriguez Rodriguez Christian De Jesus,4.7,0,1,20261106,Ramirez Mendoza Juan Carlos,8.5,0,1,20261113,Gutierrez Marquez Elisa Paulina,13.1,2,1
+161,R2,4,K,7,R2-4-K7,20261023,20261030,20261030,Rodriguez Rodriguez Christian De Jesus,0.5,0,1,20261106,Ramirez Mendoza Juan Carlos,17.2,0,1,20261113,Gutierrez Marquez Elisa Paulina,26.9,2,1
+162,R2,4,L,1,R2-4-L1,20261023,20261030,20261030,Rodriguez Rodriguez Christian De Jesus,1.9,0,1,20261106,Ramirez Mendoza Juan Carlos,12.3,0,1,20261113,Gutierrez Marquez Elisa Paulina,14.3,2,1
+163,R2,4,L,2,R2-4-L2,20261023,20261029,20261030,Rodriguez Rodriguez Christian De Jesus,3.4,0,1,20261106,Ramirez Mendoza Juan Carlos,10.9,0,1,20261113,Gutierrez Marquez Elisa Paulina,22.5,2,1
+164,R2,4,L,3,R2-4-L3,20261023,20261029,20261030,Rodriguez Rodriguez Christian De Jesus,3.8,0,1,20261106,Ramirez Mendoza Juan Carlos,21.1,1,1,20261113,Gutierrez Marquez Elisa Paulina,38.6,2,1
+165,R2,4,L,4,R2-4-L4,20261023,20261030,20261030,Rodriguez Rodriguez Christian De Jesus,2.6,0,0,20261106,Ramirez Mendoza Juan Carlos,16.3,0,1,20261113,Gutierrez Marquez Elisa Paulina,21.7,2,1
+166,R2,4,L,5,R2-4-L5,20261023,N,20261030,Rodriguez Rodriguez Christian De Jesus,NA,0,0,20261106,Ramirez Mendoza Juan Carlos,NA,NA,0,20261113,Gutierrez Marquez Elisa Paulina,NA,NA,1
+167,R2,4,L,6,R2-4-L6,20261023,N,20261030,Rodriguez Rodriguez Christian De Jesus,NA,0,0,20261106,Ramirez Mendoza Juan Carlos,NA,NA,0,20261113,Gutierrez Marquez Elisa Paulina,NA,NA,0
+168,R2,4,L,7,R2-4-L7,20261023,N,20261030,Rodriguez Rodriguez Christian De Jesus,NA,0,0,20261106,Ramirez Mendoza Juan Carlos,NA,NA,0,20261113,Gutierrez Marquez Elisa Paulina,NA,NA,1
+169,R3,1,A,1,R3-1-A1,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,3.5,0,0,20261106,Gutierrez Marquez Elisa Paulina,17.3,1,0,20261113,Salcedo Alferez Jessica Noemi,25.9,2,0
+170,R3,1,A,2,R3-1-A2,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,4.9,0,0,20261106,Gutierrez Marquez Elisa Paulina,16.9,0,1,20261113,Salcedo Alferez Jessica Noemi,21,2,0
+171,R3,1,A,3,R3-1-A3,20261023,20261028,20261030,Ramirez Mendoza Juan Carlos,5.1,0,1,20261106,Gutierrez Marquez Elisa Paulina,17,1,0,20261113,Salcedo Alferez Jessica Noemi,24.1,2,0
+172,R3,1,A,4,R3-1-A4,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,2.2,0,1,20261106,Gutierrez Marquez Elisa Paulina,15.5,1,0,20261113,Salcedo Alferez Jessica Noemi,18.9,2,0
+173,R3,1,A,5,R3-1-A5,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,6.5,0,1,20261106,Gutierrez Marquez Elisa Paulina,19,1,1,20261113,Salcedo Alferez Jessica Noemi,20.3,2,1
+174,R3,1,A,6,R3-1-A6,20261023,20261028,20261030,Ramirez Mendoza Juan Carlos,6,0,1,20261106,Gutierrez Marquez Elisa Paulina,21.6,1,1,20261113,Salcedo Alferez Jessica Noemi,31.5,2,0
+175,R3,1,A,7,R3-1-A7,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,4.6,0,1,20261106,Gutierrez Marquez Elisa Paulina,16.9,1,0,20261113,Salcedo Alferez Jessica Noemi,20.4,2,0
+176,R3,1,B,1,R3-1-B1,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,3.5,0,1,20261106,Gutierrez Marquez Elisa Paulina,13,0,1,20261113,Salcedo Alferez Jessica Noemi,5,2,1
+177,R3,1,B,2,R3-1-B2,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,4.5,0,1,20261106,Gutierrez Marquez Elisa Paulina,17.2,1,1,20261113,Salcedo Alferez Jessica Noemi,31,2,1
+178,R3,1,B,3,R3-1-B3,20261023,20261028,20261030,Ramirez Mendoza Juan Carlos,5.5,0,0,20261106,Gutierrez Marquez Elisa Paulina,19.8,1,1,20261113,Salcedo Alferez Jessica Noemi,29.5,2,1
+179,R3,1,B,4,R3-1-B4,20261023,N,20261030,Ramirez Mendoza Juan Carlos,NA,NA,1,20261106,Gutierrez Marquez Elisa Paulina,NA,NA,1,20261113,Salcedo Alferez Jessica Noemi,NA,NA,1
+180,R3,1,B,5,R3-1-B5,20261023,20261028,20261030,Ramirez Mendoza Juan Carlos,5.1,0,1,20261106,Gutierrez Marquez Elisa Paulina,21.3,1,1,20261113,Salcedo Alferez Jessica Noemi,26.5,2,1
+181,R3,1,B,6,R3-1-B6,20261023,20261028,20261030,Ramirez Mendoza Juan Carlos,5.4,0,1,20261106,Gutierrez Marquez Elisa Paulina,20.5,1,1,20261113,Salcedo Alferez Jessica Noemi,35.6,2,1
+182,R3,1,B,7,R3-1-B7,20261023,20261030,20261030,Ramirez Mendoza Juan Carlos,0.6,0,1,20261106,Gutierrez Marquez Elisa Paulina,15.7,0,1,20261113,Salcedo Alferez Jessica Noemi,17,1,1
+183,R3,1,C,1,R3-1-C1,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,4.1,0,1,20261106,Gutierrez Marquez Elisa Paulina,25.4,1,1,20261113,Salcedo Alferez Jessica Noemi,39.2,2,1
+184,R3,1,C,2,R3-1-C2,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,4.5,0,1,20261106,Gutierrez Marquez Elisa Paulina,21,1,1,20261113,Salcedo Alferez Jessica Noemi,39,2,1
+185,R3,1,C,3,R3-1-C3,20261023,20261028,20261030,Ramirez Mendoza Juan Carlos,4.7,0,0,20261106,Gutierrez Marquez Elisa Paulina,19,0,0,20261113,Salcedo Alferez Jessica Noemi,25,2,0
+186,R3,1,C,4,R3-1-C4,20261023,20261028,20261030,Ramirez Mendoza Juan Carlos,5.1,0,1,20261106,Gutierrez Marquez Elisa Paulina,14.4,0,1,20261113,Salcedo Alferez Jessica Noemi,17.4,2,1
+187,R3,1,C,5,R3-1-C5,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,5,0,1,20261106,Gutierrez Marquez Elisa Paulina,19.3,1,1,20261113,Salcedo Alferez Jessica Noemi,26,2,0
+188,R3,1,C,6,R3-1-C6,20261023,20261028,20261030,Ramirez Mendoza Juan Carlos,5.1,0,1,20261106,Gutierrez Marquez Elisa Paulina,14.5,0,1,20261113,Salcedo Alferez Jessica Noemi,17.9,2,1
+189,R3,1,C,7,R3-1-C7,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,4.5,0,0,20261106,Gutierrez Marquez Elisa Paulina,18.5,1,0,20261113,Salcedo Alferez Jessica Noemi,25.3,1,0
+190,R3,2,D,1,R3-2-D1,20261023,20261028,20261030,Gutierrez Marquez Elisa Paulina,4.4,0,1,20261106,Gutierrez Marquez Elisa Paulina,15.1,1,0,20261117,Salcedo Alferez Jessica Noemi,28.5,2,0
+191,R3,2,D,2,R3-2-D2,20261023,N,20261030,Gutierrez Marquez Elisa Paulina,NA,NA,1,20261106,Gutierrez Marquez Elisa Paulina,NA,NA,0,20261113,Salcedo Alferez Jessica Noemi,NA,NA,0
+192,R3,2,D,3,R3-2-D3,20261023,20261028,20261030,Gutierrez Marquez Elisa Paulina,6.2,0,1,20261106,Gutierrez Marquez Elisa Paulina,16.2,1,1,20261117,Salcedo Alferez Jessica Noemi,24.1,3,1
+193,R3,2,D,4,R3-2-D4,20261023,N,20261030,Gutierrez Marquez Elisa Paulina,NA,NA,1,20261106,Gutierrez Marquez Elisa Paulina,NA,NA,1,20261113,Salcedo Alferez Jessica Noemi,NA,NA,1
+194,R3,2,D,5,R3-2-D5,20261023,20261028,20261030,Gutierrez Marquez Elisa Paulina,7.8,0,1,20261106,Gutierrez Marquez Elisa Paulina,21.4,1,1,20261117,Salcedo Alferez Jessica Noemi,32.7,3,1
+195,R3,2,D,6,R3-2-D6,20261023,N,20261030,Gutierrez Marquez Elisa Paulina,NA,NA,1,20261106,Gutierrez Marquez Elisa Paulina,NA,NA,1,20261113,Salcedo Alferez Jessica Noemi,NA,NA,1
+196,R3,2,D,7,R3-2-D7,20261023,20261028,20261030,Gutierrez Marquez Elisa Paulina,8,0,1,20261106,Gutierrez Marquez Elisa Paulina,30.1,1,1,20261117,Salcedo Alferez Jessica Noemi,48.2,3,1
+197,R3,2,E,1,R3-2-E1,20261023,20261028,20261030,Gutierrez Marquez Elisa Paulina,3.7,0,1,20261106,Gutierrez Marquez Elisa Paulina,11.1,0,1,20261113,Salcedo Alferez Jessica Noemi,23.5,2,1
+198,R3,2,E,2,R3-2-E2,20261023,20261029,20261030,Gutierrez Marquez Elisa Paulina,4.8,0,1,20261106,Gutierrez Marquez Elisa Paulina,13.9,0,1,20261113,Salcedo Alferez Jessica Noemi,NA,2,1
+199,R3,2,E,3,R3-2-E3,20261023,20261029,20261030,Gutierrez Marquez Elisa Paulina,4.2,0,1,20261106,Gutierrez Marquez Elisa Paulina,17.1,1,1,20261113,Salcedo Alferez Jessica Noemi,21,2,1
+200,R3,2,E,4,R3-2-E4,20261023,20261029,20261030,Gutierrez Marquez Elisa Paulina,3.1,0,1,20261106,Gutierrez Marquez Elisa Paulina,6.9,0,1,20261113,Salcedo Alferez Jessica Noemi,NA,1,1
+201,R3,2,E,5,R3-2-E5,20261023,N,20261030,Gutierrez Marquez Elisa Paulina,NA,NA,0,20261106,Gutierrez Marquez Elisa Paulina,NA,NA,0,20261113,Salcedo Alferez Jessica Noemi,30.9,NA,0
+202,R3,2,E,6,R3-2-E6,20261023,20261101,20261030,Gutierrez Marquez Elisa Paulina,NA,NA,1,20261106,Gutierrez Marquez Elisa Paulina,7.8,0,1,20261113,Salcedo Alferez Jessica Noemi,NA,2,0
+203,R3,2,E,7,R3-2-E7,20261023,20261104,20261030,Gutierrez Marquez Elisa Paulina,NA,NA,1,20261106,Gutierrez Marquez Elisa Paulina,2.2,0,1,20261113,Salcedo Alferez Jessica Noemi,46,1,0
+204,R3,2,F,1,R3-2-F1,20261023,20261030,20261030,Gutierrez Marquez Elisa Paulina,1.2,0,1,20261106,Gutierrez Marquez Elisa Paulina,14.8,1,0,20261113,Salcedo Alferez Jessica Noemi,21,2,0
+205,R3,2,F,2,R3-2-F2,20261023,20261029,20261030,Gutierrez Marquez Elisa Paulina,3.7,0,1,20261106,Gutierrez Marquez Elisa Paulina,17.1,1,1,20261113,Salcedo Alferez Jessica Noemi,19,2,0
+206,R3,2,F,3,R3-2-F3,20261023,N,20261030,Gutierrez Marquez Elisa Paulina,NA,NA,1,20261106,Gutierrez Marquez Elisa Paulina,NA,NA,0,20261113,Salcedo Alferez Jessica Noemi,NA,NA,0
+207,R3,2,F,4,R3-2-F4,20261023,20261102,20261030,Gutierrez Marquez Elisa Paulina,NA,NA,1,20261106,Gutierrez Marquez Elisa Paulina,7.1,0,0,20261113,Salcedo Alferez Jessica Noemi,18.6,1,0
+208,R3,2,F,5,R3-2-F5,20261023,N,20261030,Gutierrez Marquez Elisa Paulina,NA,NA,1,20261106,Gutierrez Marquez Elisa Paulina,NA,NA,0,20261113,Salcedo Alferez Jessica Noemi,NA,NA,1
+209,R3,2,F,6,R3-2-F6,20261023,20261028,20261030,Gutierrez Marquez Elisa Paulina,5.8,0,1,20261106,Gutierrez Marquez Elisa Paulina,15.2,1,0,20261113,Salcedo Alferez Jessica Noemi,25.9,2,1
+210,R3,2,F,7,R3-2-F7,20261023,20261029,20261030,Gutierrez Marquez Elisa Paulina,6.5,0,1,20261106,Gutierrez Marquez Elisa Paulina,18.1,1,1,20261113,Salcedo Alferez Jessica Noemi,30.5,2,1
+211,R3,3,G,1,R3-3-G1,20261023,20261028,20261030,Marquez De La Torre Axel Emmanuel,5.7,0,1,20261106,Ponce Rocillo Haggit Regina,14.3,0,1,20261113,Lopez Machaen Paulina,17.1,1,1
+212,R3,3,G,2,R3-3-G2,20261023,20261028,20261030,Marquez De La Torre Axel Emmanuel,5.5,0,1,20261106,Ponce Rocillo Haggit Regina,19.4,1,1,20261113,Lopez Machaen Paulina,28.7,2,1
+213,R3,3,G,3,R3-3-G3,20261023,20261029,20261030,Marquez De La Torre Axel Emmanuel,5.4,0,1,20261106,Ponce Rocillo Haggit Regina,17.3,1,1,20261113,Lopez Machaen Paulina,25.4,2,1
+214,R3,3,G,4,R3-3-G4,20261023,20261029,20261030,Marquez De La Torre Axel Emmanuel,5,0,1,20261106,Ponce Rocillo Haggit Regina,14.5,1,1,20261113,Lopez Machaen Paulina,17.6,2,1
+215,R3,3,G,5,R3-3-G5,20261023,20261029,20261030,Marquez De La Torre Axel Emmanuel,2.2,0,1,20261106,Ponce Rocillo Haggit Regina,10,0,1,20261113,Lopez Machaen Paulina,21.6,2,1
+216,R3,3,G,6,R3-3-G6,20261023,20261028,20261030,Marquez De La Torre Axel Emmanuel,5.5,0,1,20261106,Ponce Rocillo Haggit Regina,20.9,1,1,20261113,Lopez Machaen Paulina,27.7,2,1
+217,R3,3,G,7,R3-3-G7,20261023,20261028,20261030,Marquez De La Torre Axel Emmanuel,5.4,0,0,20261106,Ponce Rocillo Haggit Regina,16.5,1,0,20261113,Lopez Machaen Paulina,17.2,1,0
+218,R3,3,H,1,R3-3-H1,20261023,20261029,20261030,Marquez De La Torre Axel Emmanuel,4.5,0,1,20261106,Ponce Rocillo Haggit Regina,13,0,0,20261113,Lopez Machaen Paulina,14.5,1,1
+219,R3,3,H,2,R3-3-H2,20261023,20261029,20261030,Marquez De La Torre Axel Emmanuel,3.7,0,1,20261106,Ponce Rocillo Haggit Regina,11,0,0,20261113,Lopez Machaen Paulina,12.4,2,0
+220,R3,3,H,3,R3-3-H3,20261023,20261029,20261030,Marquez De La Torre Axel Emmanuel,3.5,0,1,20261106,Ponce Rocillo Haggit Regina,13.4,1,0,20261113,Lopez Machaen Paulina,15.9,2,1
+221,R3,3,H,4,R3-3-H4,20261023,20261029,20261030,Marquez De La Torre Axel Emmanuel,5.5,0,1,20261106,Ponce Rocillo Haggit Regina,16,1,1,20261113,Lopez Machaen Paulina,18.8,1,1
+222,R3,3,H,5,R3-3-H5,20261023,20261029,20261030,Marquez De La Torre Axel Emmanuel,2.6,0,1,20261106,Ponce Rocillo Haggit Regina,13.9,1,0,20261113,Lopez Machaen Paulina,19,2,1
+223,R3,3,H,6,R3-3-H6,20261023,20261029,20261030,Marquez De La Torre Axel Emmanuel,5.4,0,1,20261106,Ponce Rocillo Haggit Regina,14.8,0,0,20261113,Lopez Machaen Paulina,16.9,1,1
+224,R3,3,H,7,R3-3-H7,20261023,20261029,20261030,Marquez De La Torre Axel Emmanuel,5.9,0,1,20261106,Ponce Rocillo Haggit Regina,20.5,1,1,20261113,Lopez Machaen Paulina,26.5,1,1
+225,R3,3,I,1,R3-3-I1,20261023,20261029,20261030,Marquez De La Torre Axel Emmanuel,5.2,0,1,20261106,Ponce Rocillo Haggit Regina,21.9,1,1,20261113,Lopez Machaen Paulina,31.4,2,1
+226,R3,3,I,2,R3-3-I2,20261023,20261028,20261030,Marquez De La Torre Axel Emmanuel,5,0,1,20261106,Ponce Rocillo Haggit Regina,16.2,1,0,20261113,Lopez Machaen Paulina,24.9,2,0
+227,R3,3,I,3,R3-3-I3,20261023,20261028,20261030,Marquez De La Torre Axel Emmanuel,7.2,0,1,20261106,Ponce Rocillo Haggit Regina,16.5,1,1,20261113,Lopez Machaen Paulina,21.2,2,1
+228,R3,3,I,4,R3-3-I4,20261023,20261029,20261030,Marquez De La Torre Axel Emmanuel,5.2,0,1,20261106,Ponce Rocillo Haggit Regina,26.9,1,0,20261113,Lopez Machaen Paulina,34.6,2,1
+229,R3,3,I,5,R3-3-I5,20261023,20261028,20261030,Marquez De La Torre Axel Emmanuel,5.8,0,1,20261106,Ponce Rocillo Haggit Regina,18.8,1,1,20261113,Lopez Machaen Paulina,27.6,2,1
+230,R3,3,I,6,R3-3-I6,20261023,20261029,20261030,Marquez De La Torre Axel Emmanuel,4.1,0,1,20261106,Ponce Rocillo Haggit Regina,13.1,0,1,20261113,Lopez Machaen Paulina,17.1,2,1
+231,R3,3,I,7,R3-3-I7,20261023,20261028,20261030,Marquez De La Torre Axel Emmanuel,5.1,0,1,20261106,Ponce Rocillo Haggit Regina,15.8,1,1,20261113,Lopez Machaen Paulina,32.1,2,1
+232,R3,4,J,1,R3-4-J1,20261023,20261028,20261030,Marquez De La Torre Axel Emmanuel,7.1,0,1,20261106,Ponce Rocillo Haggit Regina,29.9,1,1,20261113,Lopez Machaen Paulina,39.9,2,1
+233,R3,4,J,2,R3-4-J2,20261023,N,20261030,Marquez De La Torre Axel Emmanuel,NA,NA,0,20261106,Ponce Rocillo Haggit Regina,NA,NA,0,20261113,Lopez Machaen Paulina,NA,NA,0
+234,R3,4,J,3,R3-4-J3,20261023,20261029,20261030,Marquez De La Torre Axel Emmanuel,6,0,1,20261106,Ponce Rocillo Haggit Regina,19.5,1,1,20261113,Lopez Machaen Paulina,27.1,2,1
+235,R3,4,J,4,R3-4-J4,20261023,20261029,20261030,Marquez De La Torre Axel Emmanuel,4.6,0,1,20261106,Ponce Rocillo Haggit Regina,14.7,1,0,20261113,Lopez Machaen Paulina,20.6,2,0
+236,R3,4,J,5,R3-4-J5,20261023,20261028,20261030,Marquez De La Torre Axel Emmanuel,5.8,0,1,20261106,Ponce Rocillo Haggit Regina,16.1,1,1,20261113,Lopez Machaen Paulina,20.2,2,1
+237,R3,4,J,6,R3-4-J6,20261023,20261029,20261030,Marquez De La Torre Axel Emmanuel,4.7,0,1,20261106,Ponce Rocillo Haggit Regina,14.2,1,1,20261113,Lopez Machaen Paulina,18,2,1
+238,R3,4,J,7,R3-4-J7,20261023,20261028,20261030,Marquez De La Torre Axel Emmanuel,7,0,1,20261106,Ponce Rocillo Haggit Regina,19.8,1,0,20261113,Lopez Machaen Paulina,28.8,2,1
+239,R3,4,K,1,R3-4-K1,20261023,20261029,20261030,Marquez De La Torre Axel Emmanuel,5.7,0,1,20261106,Ponce Rocillo Haggit Regina,19.2,1,1,20261113,Lopez Machaen Paulina,24.2,2,1
+240,R3,4,K,2,R3-4-K2,20261023,20261028,20261030,Marquez De La Torre Axel Emmanuel,6.9,0,1,20261106,Ponce Rocillo Haggit Regina,19.1,1,1,20261113,Lopez Machaen Paulina,26.6,2,1
+241,R3,4,K,3,R3-4-K3,20261023,20261028,20261030,Marquez De La Torre Axel Emmanuel,7.3,0,1,20261106,Ponce Rocillo Haggit Regina,23.4,1,1,20261113,Lopez Machaen Paulina,39.9,2,1
+242,R3,4,K,4,R3-4-K4,20261023,N,20261030,Marquez De La Torre Axel Emmanuel,NA,NA,1,20261106,Ponce Rocillo Haggit Regina,NA,NA,1,20261113,Lopez Machaen Paulina,NA,NA,0
+243,R3,4,K,5,R3-4-K5,20261023,20261029,20261030,Marquez De La Torre Axel Emmanuel,4.2,0,1,20261106,Ponce Rocillo Haggit Regina,14.6,1,1,20261113,Lopez Machaen Paulina,18.7,2,1
+244,R3,4,K,6,R3-4-K6,20261023,20261028,20261030,Marquez De La Torre Axel Emmanuel,6.6,0,1,20261106,Ponce Rocillo Haggit Regina,17.7,1,1,20261113,Lopez Machaen Paulina,30.4,2,1
+245,R3,4,K,7,R3-4-K7,20261023,20261029,20261030,Marquez De La Torre Axel Emmanuel,6.3,0,1,20261106,Ponce Rocillo Haggit Regina,20,1,1,20261113,Lopez Machaen Paulina,31.2,2,1
+246,R3,4,L,1,R3-4-L1,20261023,20261029,20261030,Marquez De La Torre Axel Emmanuel,4.2,0,1,20261106,Ponce Rocillo Haggit Regina,15.3,0,1,20261113,Lopez Machaen Paulina,21.4,1,1
+247,R3,4,L,2,R3-4-L2,20261023,20261030,20261030,Marquez De La Torre Axel Emmanuel,2.1,0,0,20261106,Ponce Rocillo Haggit Regina,8.1,0,1,20261113,Lopez Machaen Paulina,16,2,1
+248,R3,4,L,3,R3-4-L3,20261023,20261029,20261030,Marquez De La Torre Axel Emmanuel,5.2,0,1,20261106,Ponce Rocillo Haggit Regina,22.9,1,1,20261113,Lopez Machaen Paulina,37.6,2,1
+249,R3,4,L,4,R3-4-L4,20261023,20261029,20261030,Marquez De La Torre Axel Emmanuel,5.5,0,1,20261106,Ponce Rocillo Haggit Regina,15.9,1,0,20261113,Lopez Machaen Paulina,20.3,1,1
+250,R3,4,L,5,R3-4-L5,20261023,N,20261030,Marquez De La Torre Axel Emmanuel,NA,NA,0,20261106,Ponce Rocillo Haggit Regina,NA,NA,0,20261113,Lopez Machaen Paulina,NA,NA,1
+251,R3,4,L,6,R3-4-L6,20261023,N,20261030,Marquez De La Torre Axel Emmanuel,NA,NA,0,20261106,Ponce Rocillo Haggit Regina,NA,NA,0,20261113,Lopez Machaen Paulina,NA,NA,0
+252,R3,4,L,7,R3-4-L7,20261023,N,20261030,Marquez De La Torre Axel Emmanuel,NA,NA,0,20261106,Ponce Rocillo Haggit Regina,NA,NA,0,20261113,Lopez Machaen Paulina,NA,NA,0
+253,R4,1,A,1,R4-1-A1,20261023,20261030,20261030,Villicaña Vazquez Andrea,0.03,0,0,20261106,Marquez De La Torre Axel Emmanuel,16.7,1,0,20261113,Bravo Esparza Jessica Gabriela,25.2,2,0
+254,R4,1,A,2,R4-1-A2,20261023,20261028,20261030,Villicaña Vazquez Andrea,7,0,1,20261106,Marquez De La Torre Axel Emmanuel,17.7,0,1,20261113,Bravo Esparza Jessica Gabriela,18,1,0
+255,R4,1,A,3,R4-1-A3,20261023,20261028,20261030,Villicaña Vazquez Andrea,6.5,0,1,20261106,Marquez De La Torre Axel Emmanuel,19.2,1,1,20261113,Bravo Esparza Jessica Gabriela,22.2,2,1
+256,R4,1,A,4,R4-1-A4,20261023,20261028,20261030,Villicaña Vazquez Andrea,6,0,1,20261106,Marquez De La Torre Axel Emmanuel,19.4,0,1,20261113,Bravo Esparza Jessica Gabriela,22,2,0
+257,R4,1,A,5,R4-1-A5,20261023,20261029,20261030,Villicaña Vazquez Andrea,6.9,0,1,20261106,Marquez De La Torre Axel Emmanuel,23.1,0,1,20261113,Bravo Esparza Jessica Gabriela,28.3,2,1
+258,R4,1,A,6,R4-1-A6,20261023,20261029,20261030,Villicaña Vazquez Andrea,5,0,1,20261106,Marquez De La Torre Axel Emmanuel,20,1,1,20261113,Bravo Esparza Jessica Gabriela,26.7,2,1
+259,R4,1,A,7,R4-1-A7,20261023,20261029,20261030,Villicaña Vazquez Andrea,5,0,1,20261106,Marquez De La Torre Axel Emmanuel,19.7,1,1,20261113,Bravo Esparza Jessica Gabriela,23.9,1,0
+260,R4,1,B,1,R4-1-B1,20261023,20261029,20261030,Villicaña Vazquez Andrea,4.6,0,1,20261106,Marquez De La Torre Axel Emmanuel,18.3,0,1,20261113,Bravo Esparza Jessica Gabriela,19.5,2,1
+261,R4,1,B,2,R4-1-B2,20261023,20261031,20261030,Villicaña Vazquez Andrea,NA,NA,1,20261106,Marquez De La Torre Axel Emmanuel,9.8,0,1,20261113,Bravo Esparza Jessica Gabriela,16.1,1,1
+262,R4,1,B,3,R4-1-B3,20261023,20261028,20261030,Villicaña Vazquez Andrea,6,0,1,20261106,Marquez De La Torre Axel Emmanuel,21.8,1,1,20261113,Bravo Esparza Jessica Gabriela,25.3,2,1
+263,R4,1,B,4,R4-1-B4,20261023,20261029,20261030,Villicaña Vazquez Andrea,5.2,0,1,20261106,Marquez De La Torre Axel Emmanuel,16.6,1,1,20261113,Bravo Esparza Jessica Gabriela,18.6,2,1
+264,R4,1,B,5,R4-1-B5,20261023,20261028,20261030,Villicaña Vazquez Andrea,6.1,0,1,20261106,Marquez De La Torre Axel Emmanuel,24.7,1,1,20261113,Bravo Esparza Jessica Gabriela,37.2,3,1
+265,R4,1,B,6,R4-1-B6,20261023,20261028,20261030,Villicaña Vazquez Andrea,7.9,0,1,20261106,Marquez De La Torre Axel Emmanuel,23.6,1,1,20261113,Bravo Esparza Jessica Gabriela,34.9,2,1
+266,R4,1,B,7,R4-1-B7,20261023,20261029,20261030,Villicaña Vazquez Andrea,4.5,0,1,20261106,Marquez De La Torre Axel Emmanuel,15.4,1,1,20261113,Bravo Esparza Jessica Gabriela,20,2,1
+267,R4,1,C,1,R4-1-C1,20261023,20261028,20261030,Villicaña Vazquez Andrea,6.7,0,1,20261106,Marquez De La Torre Axel Emmanuel,29.9,1,1,20261113,Bravo Esparza Jessica Gabriela,43.5,3,1
+268,R4,1,C,2,R4-1-C2,20261023,20261029,20261030,Villicaña Vazquez Andrea,3,0,1,20261106,Marquez De La Torre Axel Emmanuel,19.2,1,1,20261113,Bravo Esparza Jessica Gabriela,33.8,2,1
+269,R4,1,C,3,R4-1-C3,20261023,20261028,20261030,Villicaña Vazquez Andrea,5.2,0,0,20261106,Marquez De La Torre Axel Emmanuel,14.6,1,0,20261113,Bravo Esparza Jessica Gabriela,20.2,2,0
+270,R4,1,C,4,R4-1-C4,20261023,20261028,20261030,Villicaña Vazquez Andrea,5.5,0,1,20261106,Marquez De La Torre Axel Emmanuel,16.6,1,1,20261113,Bravo Esparza Jessica Gabriela,15.7,2,1
+271,R4,1,C,5,R4-1-C5,20261023,20261028,20261030,Villicaña Vazquez Andrea,6,0,1,20261106,Marquez De La Torre Axel Emmanuel,19,1,1,20261113,Bravo Esparza Jessica Gabriela,25.5,2,0
+272,R4,1,C,6,R4-1-C6,20261023,20261104,20261030,Villicaña Vazquez Andrea,NA,NA,1,20261106,Marquez De La Torre Axel Emmanuel,3.2,0,0,20261113,Bravo Esparza Jessica Gabriela,6.2,0,0
+273,R4,1,C,7,R4-1-C7,20261023,20261029,20261030,Villicaña Vazquez Andrea,4.2,0,1,20261106,Marquez De La Torre Axel Emmanuel,16.4,1,1,20261113,Bravo Esparza Jessica Gabriela,17,1,1
+274,R4,2,D,1,R4-2-D1,20261023,20261029,20261030,Villicaña Vazquez Andrea,4.8,0,1,20261106,Marquez De La Torre Axel Emmanuel,18.3,1,1,20261113,Bravo Esparza Jessica Gabriela,25,2,0
+275,R4,2,D,2,R4-2-D2,20261023,20261028,20261030,Villicaña Vazquez Andrea,6.6,0,1,20261106,Marquez De La Torre Axel Emmanuel,18,1,1,20261113,Bravo Esparza Jessica Gabriela,24.3,2,0
+276,R4,2,D,3,R4-2-D3,20261023,20261028,20261030,Villicaña Vazquez Andrea,6.4,0,1,20261106,Marquez De La Torre Axel Emmanuel,20.9,1,1,20261113,Bravo Esparza Jessica Gabriela,27.2,2,1
+277,R4,2,D,4,R4-2-D4,20261023,20261028,20261030,Villicaña Vazquez Andrea,5.9,0,1,20261106,Marquez De La Torre Axel Emmanuel,24.1,1,1,20261113,Bravo Esparza Jessica Gabriela,40.4,2,1
+278,R4,2,D,5,R4-2-D5,20261023,20261029,20261030,Villicaña Vazquez Andrea,4.5,0,1,20261106,Marquez De La Torre Axel Emmanuel,19.4,1,1,20261113,Bravo Esparza Jessica Gabriela,30.6,2,1
+279,R4,2,D,6,R4-2-D6,20261023,20261028,20261030,Villicaña Vazquez Andrea,5.6,0,1,20261106,Marquez De La Torre Axel Emmanuel,17.4,1,1,20261113,Bravo Esparza Jessica Gabriela,24.7,2,1
+280,R4,2,D,7,R4-2-D7,20261023,20261029,20261030,Villicaña Vazquez Andrea,3.5,0,1,20261106,Marquez De La Torre Axel Emmanuel,12.4,1,1,20261113,Bravo Esparza Jessica Gabriela,24.2,2,1
+281,R4,2,E,1,R4-2-E1,20261023,20261029,20261030,Villicaña Vazquez Andrea,3.6,0,1,20261106,Marquez De La Torre Axel Emmanuel,16.6,1,1,20261113,Bravo Esparza Jessica Gabriela,30.5,2,1
+282,R4,2,E,2,R4-2-E2,20261023,20261029,20261030,Villicaña Vazquez Andrea,3.5,0,1,20261106,Marquez De La Torre Axel Emmanuel,14.1,0,1,20261113,Bravo Esparza Jessica Gabriela,18,2,1
+283,R4,2,E,3,R4-2-E3,20261023,20261104,20261030,Villicaña Vazquez Andrea,NA,NA,1,20261106,Marquez De La Torre Axel Emmanuel,5,0,1,20261113,Bravo Esparza Jessica Gabriela,21.2,1,1
+284,R4,2,E,4,R4-2-E4,20261023,20261028,20261030,Villicaña Vazquez Andrea,5.2,0,1,20261106,Marquez De La Torre Axel Emmanuel,18.7,1,1,20261113,Bravo Esparza Jessica Gabriela,25.6,2,1
+285,R4,2,E,5,R4-2-E5,20261023,20261030,20261030,Villicaña Vazquez Andrea,0.02,0,0,20261106,Marquez De La Torre Axel Emmanuel,14.9,1,0,20261113,Bravo Esparza Jessica Gabriela,22.6,2,0
+286,R4,2,E,6,R4-2-E6,20261023,20261028,20261030,Villicaña Vazquez Andrea,6,0,1,20261106,Marquez De La Torre Axel Emmanuel,18.2,1,1,20261113,Bravo Esparza Jessica Gabriela,24.2,2,1
+287,R4,2,E,7,R4-2-E7,20261023,20261028,20261030,Villicaña Vazquez Andrea,5,0,1,20261106,Marquez De La Torre Axel Emmanuel,14.6,1,1,20261113,Bravo Esparza Jessica Gabriela,20.3,2,1
+288,R4,2,F,1,R4-2-F1,20261023,20261029,20261030,Villicaña Vazquez Andrea,3.3,0,1,20261106,Marquez De La Torre Axel Emmanuel,10.8,1,0,20261113,Bravo Esparza Jessica Gabriela,10.6,2,0
+289,R4,2,F,2,R4-2-F2,20261023,20261028,20261030,Villicaña Vazquez Andrea,6,0,1,20261106,Marquez De La Torre Axel Emmanuel,15.5,0,1,20261113,Bravo Esparza Jessica Gabriela,15.2,2,1
+290,R4,2,F,3,R4-2-F3,20261023,20261030,20261030,Villicaña Vazquez Andrea,0.01,0,1,20261106,Marquez De La Torre Axel Emmanuel,11.1,0,1,20261113,Bravo Esparza Jessica Gabriela,19.9,2,1
+291,R4,2,F,4,R4-2-F4,20261023,N,20261030,Villicaña Vazquez Andrea,NA,NA,1,20261106,Marquez De La Torre Axel Emmanuel,NA,NA,1,20261113,Bravo Esparza Jessica Gabriela,NA,NA,1
+292,R4,2,F,5,R4-2-F5,20261023,20261028,20261030,Villicaña Vazquez Andrea,4.5,0,1,20261106,Marquez De La Torre Axel Emmanuel,13.8,1,1,20261113,Bravo Esparza Jessica Gabriela,17,2,1
+293,R4,2,F,6,R4-2-F6,20261023,20261028,20261030,Villicaña Vazquez Andrea,6,0,1,20261106,Marquez De La Torre Axel Emmanuel,25.9,1,1,20261113,Bravo Esparza Jessica Gabriela,37.9,2,1
+294,R4,2,F,7,R4-2-F7,20261023,20261028,20261030,Villicaña Vazquez Andrea,8.3,0,1,20261106,Marquez De La Torre Axel Emmanuel,22,1,1,20261113,Bravo Esparza Jessica Gabriela,37.2,2,1
+295,R4,3,G,1,R4-3-G1,20261023,20261028,20261030,Bravo Esparza Jessica Gabriela,5.6,0,1,20261106,Diaz Jardinez Johan Danniel,15.4,0,1,20261113,Villicaña Vazquez Andrea,18.5,1,1
+296,R4,3,G,2,R4-3-G2,20261023,20261029,20261030,Bravo Esparza Jessica Gabriela,5.4,0,1,20261106,Diaz Jardinez Johan Danniel,20.2,1,1,20261113,Villicaña Vazquez Andrea,35,2,1
+297,R4,3,G,3,R4-3-G3,20261023,20261028,20261030,Bravo Esparza Jessica Gabriela,4.4,0,1,20261106,Diaz Jardinez Johan Danniel,12.9,1,1,20261113,Villicaña Vazquez Andrea,19,2,1
+298,R4,3,G,4,R4-3-G4,20261023,20261028,20261030,Bravo Esparza Jessica Gabriela,5.2,0,1,20261106,Diaz Jardinez Johan Danniel,11.5,0,1,20261113,Villicaña Vazquez Andrea,12.1,2,1
+299,R4,3,G,5,R4-3-G5,20261023,20261029,20261030,Bravo Esparza Jessica Gabriela,3.5,0,0,20261106,Diaz Jardinez Johan Danniel,10,0,1,20261113,Villicaña Vazquez Andrea,13.2,2,1
+300,R4,3,G,6,R4-3-G6,20261023,20261028,20261030,Bravo Esparza Jessica Gabriela,4.2,0,1,20261106,Diaz Jardinez Johan Danniel,9.7,0,1,20261113,Villicaña Vazquez Andrea,22,2,1
+301,R4,3,G,7,R4-3-G7,20261023,20261028,20261030,Bravo Esparza Jessica Gabriela,5.3,0,0,20261106,Diaz Jardinez Johan Danniel,15,0,0,20261113,Villicaña Vazquez Andrea,18.4,1,0
+302,R4,3,H,1,R4-3-H1,20261023,20261028,20261030,Bravo Esparza Jessica Gabriela,4.7,0,1,20261106,Diaz Jardinez Johan Danniel,18.8,1,1,20261113,Villicaña Vazquez Andrea,25.4,2,1
+303,R4,3,H,2,R4-3-H2,20261023,20261028,20261030,Bravo Esparza Jessica Gabriela,6.4,0,1,20261106,Diaz Jardinez Johan Danniel,17.7,1,1,20261113,Villicaña Vazquez Andrea,23.7,2,1
+304,R4,3,H,3,R4-3-H3,20261023,20261029,20261030,Bravo Esparza Jessica Gabriela,4.2,0,1,20261106,Diaz Jardinez Johan Danniel,15.6,1,1,20261113,Villicaña Vazquez Andrea,22.5,2,1
+305,R4,3,H,4,R4-3-H4,20261023,20261028,20261030,Bravo Esparza Jessica Gabriela,5.4,0,1,20261106,Diaz Jardinez Johan Danniel,14.9,0,1,20261113,Villicaña Vazquez Andrea,18.2,1,1
+306,R4,3,H,5,R4-3-H5,20261023,20261028,20261030,Bravo Esparza Jessica Gabriela,6.5,0,1,20261106,Diaz Jardinez Johan Danniel,13.8,0,1,20261113,Villicaña Vazquez Andrea,28,2,1
+307,R4,3,H,6,R4-3-H6,20261023,20261029,20261030,Bravo Esparza Jessica Gabriela,5.6,0,1,20261106,Diaz Jardinez Johan Danniel,18.9,1,1,20261113,Villicaña Vazquez Andrea,25,2,0
+308,R4,3,H,7,R4-3-H7,20261023,20261028,20261030,Bravo Esparza Jessica Gabriela,6.1,0,1,20261106,Diaz Jardinez Johan Danniel,13.9,0,1,20261113,Villicaña Vazquez Andrea,16.2,1,1
+309,R4,3,I,1,R4-3-I1,20261023,20261102,20261030,Bravo Esparza Jessica Gabriela,NA,NA,1,20261106,Diaz Jardinez Johan Danniel,2.6,0,1,20261113,Villicaña Vazquez Andrea,2.5,0,1
+310,R4,3,I,2,R4-3-I2,20261023,20261029,20261030,Bravo Esparza Jessica Gabriela,5.6,0,1,20261106,Diaz Jardinez Johan Danniel,16.2,0,1,20261113,Villicaña Vazquez Andrea,23.5,2,1
+311,R4,3,I,3,R4-3-I3,20261023,20261029,20261030,Bravo Esparza Jessica Gabriela,3.4,0,1,20261106,Diaz Jardinez Johan Danniel,10.9,0,1,20261113,Villicaña Vazquez Andrea,13.3,2,1
+312,R4,3,I,4,R4-3-I4,20261023,N,20261030,Bravo Esparza Jessica Gabriela,NA,NA,1,20261106,Diaz Jardinez Johan Danniel,NA,NA,1,20261113,Villicaña Vazquez Andrea,NA,NA,1
+313,R4,3,I,5,R4-3-I5,20261023,20261028,20261030,Bravo Esparza Jessica Gabriela,6.4,0,1,20261106,Diaz Jardinez Johan Danniel,19.7,1,1,20261113,Villicaña Vazquez Andrea,31.6,2,1
+314,R4,3,I,6,R4-3-I6,20261023,20261029,20261030,Bravo Esparza Jessica Gabriela,5.7,0,1,20261106,Diaz Jardinez Johan Danniel,16.5,0,1,20261113,Villicaña Vazquez Andrea,21,2,1
+315,R4,3,I,7,R4-3-I7,20261023,20261029,20261030,Bravo Esparza Jessica Gabriela,4.7,0,0,20261106,Diaz Jardinez Johan Danniel,27.6,1,0,20261113,Villicaña Vazquez Andrea,43.5,2,1
+316,R4,4,J,1,R4-4-J1,20261023,20261029,20261030,Bravo Esparza Jessica Gabriela,4.1,0,1,20261106,Diaz Jardinez Johan Danniel,17.1,1,1,20261113,Villicaña Vazquez Andrea,29.9,2,1
+317,R4,4,J,2,R4-4-J2,20261023,20261029,20261030,Bravo Esparza Jessica Gabriela,4.8,0,0,20261106,Diaz Jardinez Johan Danniel,15.5,1,0,20261113,Villicaña Vazquez Andrea,22.4,2,0
+318,R4,4,J,3,R4-4-J3,20261023,20261028,20261030,Bravo Esparza Jessica Gabriela,7.7,0,1,20261106,Diaz Jardinez Johan Danniel,20,0,1,20261113,Villicaña Vazquez Andrea,25,2,1
+319,R4,4,J,4,R4-4-J4,20261023,20261029,20261030,Bravo Esparza Jessica Gabriela,5.7,0,1,20261106,Diaz Jardinez Johan Danniel,18,0,1,20261113,Villicaña Vazquez Andrea,23.5,2,1
+320,R4,4,J,5,R4-4-J5,20261023,20261029,20261030,Bravo Esparza Jessica Gabriela,5.4,0,1,20261106,Diaz Jardinez Johan Danniel,19,0,1,20261113,Villicaña Vazquez Andrea,22.4,2,1
+321,R4,4,J,6,R4-4-J6,20261023,20261028,20261030,Bravo Esparza Jessica Gabriela,6.3,0,1,20261106,Diaz Jardinez Johan Danniel,17.2,1,1,20261113,Villicaña Vazquez Andrea,23.1,2,1
+322,R4,4,J,7,R4-4-J7,20261023,20261029,20261030,Bravo Esparza Jessica Gabriela,6.7,0,1,20261106,Diaz Jardinez Johan Danniel,18.3,0,1,20261113,Villicaña Vazquez Andrea,26,2,1
+323,R4,4,K,1,R4-4-K1,20261023,20261028,20261030,Bravo Esparza Jessica Gabriela,6.7,0,1,20261106,Diaz Jardinez Johan Danniel,19.2,1,1,20261113,Villicaña Vazquez Andrea,26.5,2,1
+324,R4,4,K,2,R4-4-K2,20261023,20261028,20261030,Bravo Esparza Jessica Gabriela,6.8,0,1,20261106,Diaz Jardinez Johan Danniel,18.4,1,1,20261113,Villicaña Vazquez Andrea,25,2,1
+325,R4,4,K,3,R4-4-K3,20261023,20261028,20261030,Bravo Esparza Jessica Gabriela,6.5,0,1,20261106,Diaz Jardinez Johan Danniel,21.4,1,1,20261113,Villicaña Vazquez Andrea,26.5,2,1
+326,R4,4,K,4,R4-4-K4,20261023,20261029,20261030,Bravo Esparza Jessica Gabriela,1.6,0,1,20261106,Diaz Jardinez Johan Danniel,16.1,0,1,20261113,Villicaña Vazquez Andrea,26,2,1
+327,R4,4,K,5,R4-4-K5,20261023,20261029,20261030,Bravo Esparza Jessica Gabriela,5,0,1,20261106,Diaz Jardinez Johan Danniel,19.8,1,1,20261113,Villicaña Vazquez Andrea,27.4,2,1
+328,R4,4,K,6,R4-4-K6,20261023,20261028,20261030,Bravo Esparza Jessica Gabriela,6.5,0,1,20261106,Diaz Jardinez Johan Danniel,22.5,1,1,20261113,Villicaña Vazquez Andrea,25,2,1
+329,R4,4,K,7,R4-4-K7,20261023,20261028,20261030,Bravo Esparza Jessica Gabriela,4.7,0,1,20261106,Diaz Jardinez Johan Danniel,15.4,0,1,20261113,Villicaña Vazquez Andrea,23,2,1
+330,R4,4,L,1,R4-4-L1,20261023,20261030,20261030,Bravo Esparza Jessica Gabriela,1.5,0,1,20261106,Diaz Jardinez Johan Danniel,11.3,0,1,20261113,Villicaña Vazquez Andrea,16,2,1
+331,R4,4,L,2,R4-4-L2,20261023,20261030,20261030,Bravo Esparza Jessica Gabriela,1.7,0,1,20261106,Diaz Jardinez Johan Danniel,15.4,0,1,20261113,Villicaña Vazquez Andrea,27.5,2,1
+332,R4,4,L,3,R4-4-L3,20261023,20261029,20261030,Bravo Esparza Jessica Gabriela,6,0,1,20261106,Diaz Jardinez Johan Danniel,21.4,1,1,20261113,Villicaña Vazquez Andrea,24.6,2,1
+333,R4,4,L,4,R4-4-L4,20261023,20261028,20261030,Bravo Esparza Jessica Gabriela,6.5,0,0,20261106,Diaz Jardinez Johan Danniel,15.8,0,0,20261113,Villicaña Vazquez Andrea,16,1,1
+334,R4,4,L,5,R4-4-L5,20261023,N,20261030,Bravo Esparza Jessica Gabriela,NA,NA,0,20261106,Diaz Jardinez Johan Danniel,NA,NA,0,20261113,Villicaña Vazquez Andrea,NA,NA,1
+335,R4,4,L,6,R4-4-L6,20261023,N,20261030,Bravo Esparza Jessica Gabriela,NA,NA,0,20261106,Diaz Jardinez Johan Danniel,NA,NA,0,20261113,Villicaña Vazquez Andrea,NA,NA,0
+336,R4,4,L,7,R4-4-L7,20261023,N,20261030,Bravo Esparza Jessica Gabriela,NA,NA,0,20261106,Diaz Jardinez Johan Danniel,NA,NA,0,20261113,Villicaña Vazquez Andrea,NA,NA,0
+337,R5,1,A,1,R5-1-A1,20261023,20261029,20261030,Lopez Machaen Paulina,5.4,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,17.9,0,0,20261113,Huerta Luna Sofia De La Paz,18.2,1,0
+338,R5,1,A,2,R5-1-A2,20261023,20261029,20261030,Lopez Machaen Paulina,3.4,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,14,0,1,20261113,Huerta Luna Sofia De La Paz,16.5,1,1
+339,R5,1,A,3,R5-1-A3,20261023,20261029,20261030,Lopez Machaen Paulina,4.5,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,17.5,1,1,20261113,Huerta Luna Sofia De La Paz,21.4,2,1
+340,R5,1,A,4,R5-1-A4,20261023,20261104,20261030,Lopez Machaen Paulina,NA,NA,1,20261106,Rodriguez Rodriguez Christian De Jesus,4.5,0,1,20261113,Huerta Luna Sofia De La Paz,14,1,0
+341,R5,1,A,5,R5-1-A5,20261023,20261029,20261030,Lopez Machaen Paulina,3.1,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,17.6,0,1,20261113,Huerta Luna Sofia De La Paz,21,1,1
+342,R5,1,A,6,R5-1-A6,20261023,20261029,20261030,Lopez Machaen Paulina,3,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,14.1,0,1,20261113,Huerta Luna Sofia De La Paz,18.3,1,1
+343,R5,1,A,7,R5-1-A7,20261023,20261028,20261030,Lopez Machaen Paulina,5.8,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,20.5,1,1,20261113,Huerta Luna Sofia De La Paz,28,2,1
+344,R5,1,B,1,R5-1-B1,20261023,20261029,20261030,Lopez Machaen Paulina,5.4,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,18.1,0,1,20261113,Huerta Luna Sofia De La Paz,18,1,1
+345,R5,1,B,2,R5-1-B2,20261023,20261029,20261030,Lopez Machaen Paulina,4.1,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,20.6,1,1,20261113,Huerta Luna Sofia De La Paz,29,2,1
+346,R5,1,B,3,R5-1-B3,20261023,20261028,20261030,Lopez Machaen Paulina,6.2,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,20,1,1,20261113,Huerta Luna Sofia De La Paz,27.1,2,1
+347,R5,1,B,4,R5-1-B4,20261023,20261029,20261030,Lopez Machaen Paulina,2.5,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,19.1,0,1,20261113,Huerta Luna Sofia De La Paz,17.5,2,1
+348,R5,1,B,5,R5-1-B5,20261023,20261030,20261030,Lopez Machaen Paulina,0.4,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,14,0,1,20261113,Huerta Luna Sofia De La Paz,24.1,2,1
+349,R5,1,B,6,R5-1-B6,20261023,20261030,20261030,Lopez Machaen Paulina,0.3,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,0.5,0,1,20261113,Huerta Luna Sofia De La Paz,0.3,0,1
+350,R5,1,B,7,R5-1-B7,20261023,20261030,20261030,Lopez Machaen Paulina,1.2,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,14.9,0,1,20261113,Huerta Luna Sofia De La Paz,21.6,2,1
+351,R5,1,C,1,R5-1-C1,20261023,20261105,20261030,Lopez Machaen Paulina,NA,NA,1,20261106,Rodriguez Rodriguez Christian De Jesus,14,0,0,20261113,Huerta Luna Sofia De La Paz,18,1,1
+352,R5,1,C,2,R5-1-C2,20261023,20261104,20261030,Lopez Machaen Paulina,NA,NA,1,20261106,Rodriguez Rodriguez Christian De Jesus,4.4,0,1,20261113,Huerta Luna Sofia De La Paz,20.4,1,1
+353,R5,1,C,3,R5-1-C3,20261023,20261029,20261030,Lopez Machaen Paulina,3.3,0,0,20261106,Rodriguez Rodriguez Christian De Jesus,13.6,0,1,20261113,Huerta Luna Sofia De La Paz,15.3,2,0
+354,R5,1,C,4,R5-1-C4,20261023,20261029,20261030,Lopez Machaen Paulina,4.5,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,15.1,0,1,20261113,Huerta Luna Sofia De La Paz,16.3,1,1
+355,R5,1,C,5,R5-1-C5,20261023,20261029,20261030,Lopez Machaen Paulina,5.4,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,17.1,0,1,20261113,Huerta Luna Sofia De La Paz,21.1,2,1
+356,R5,1,C,6,R5-1-C6,20261023,20261029,20261030,Lopez Machaen Paulina,5.6,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,14.9,0,0,20261113,Huerta Luna Sofia De La Paz,17,1,1
+357,R5,1,C,7,R5-1-C7,20261023,20261030,20261030,Lopez Machaen Paulina,1,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,12.5,0,0,20261113,Huerta Luna Sofia De La Paz,18.7,1,1
+358,R5,2,D,1,R5-2-D1,20261023,20261028,20261030,Lopez Machaen Paulina,6.8,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,18.8,1,1,20261113,Huerta Luna Sofia De La Paz,24.5,2,1
+359,R5,2,D,2,R5-2-D2,20261023,20261029,20261030,Lopez Machaen Paulina,5.6,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,16,0,1,20261113,Huerta Luna Sofia De La Paz,18.4,2,0
+360,R5,2,D,3,R5-2-D3,20261023,20261029,20261030,Lopez Machaen Paulina,5.4,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,13.6,0,1,20261113,Huerta Luna Sofia De La Paz,14.5,2,1
+361,R5,2,D,4,R5-2-D4,20261023,20261028,20261030,Lopez Machaen Paulina,7,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,22.4,1,1,20261113,Huerta Luna Sofia De La Paz,32.7,2,1
+362,R5,2,D,5,R5-2-D5,20261023,20261029,20261030,Lopez Machaen Paulina,6.9,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,23.4,1,1,20261113,Huerta Luna Sofia De La Paz,33.5,2,1
+363,R5,2,D,6,R5-2-D6,20261023,20261031,20261030,Lopez Machaen Paulina,NA,NA,1,20261106,Rodriguez Rodriguez Christian De Jesus,15,0,1,20261113,Huerta Luna Sofia De La Paz,20.9,1,1
+364,R5,2,D,7,R5-2-D7,20261023,20261029,20261030,Lopez Machaen Paulina,5.9,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,24,1,1,20261113,Huerta Luna Sofia De La Paz,31.8,2,1
+365,R5,2,E,1,R5-2-E1,20261023,20261030,20261030,Lopez Machaen Paulina,2,0,0,20261106,Rodriguez Rodriguez Christian De Jesus,17.2,0,1,20261113,Huerta Luna Sofia De La Paz,28,2,1
+366,R5,2,E,2,R5-2-E2,20261023,20261030,20261030,Lopez Machaen Paulina,0.5,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,10.2,0,1,20261113,Huerta Luna Sofia De La Paz,13.4,2,1
+367,R5,2,E,3,R5-2-E3,20261023,20261103,20261030,Lopez Machaen Paulina,NA,NA,1,20261106,Rodriguez Rodriguez Christian De Jesus,8.1,0,1,20261113,Huerta Luna Sofia De La Paz,24.6,1,1
+368,R5,2,E,4,R5-2-E4,20261023,N,20261030,Lopez Machaen Paulina,NA,NA,1,20261106,Rodriguez Rodriguez Christian De Jesus,NA,NA,1,20261113,Huerta Luna Sofia De La Paz,NA,NA,1
+369,R5,2,E,5,R5-2-E5,20261023,20261028,20261030,Lopez Machaen Paulina,6.1,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,17.3,0,0,20261113,Huerta Luna Sofia De La Paz,16.5,2,1
+370,R5,2,E,6,R5-2-E6,20261023,20261028,20261030,Lopez Machaen Paulina,5.7,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,16.9,1,1,20261113,Huerta Luna Sofia De La Paz,21.2,1,1
+371,R5,2,E,7,R5-2-E7,20261023,20261028,20261030,Lopez Machaen Paulina,5.9,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,15.5,1,0,20261113,Huerta Luna Sofia De La Paz,17.9,2,1
+372,R5,2,F,1,R5-2-F1,20261023,20261028,20261030,Lopez Machaen Paulina,6.1,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,18.5,1,1,20261113,Huerta Luna Sofia De La Paz,22,2,1
+373,R5,2,F,2,R5-2-F2,20261023,20261030,20261030,Lopez Machaen Paulina,3.5,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,17.6,0,1,20261113,Huerta Luna Sofia De La Paz,22.4,2,1
+374,R5,2,F,3,R5-2-F3,20261023,20261028,20261030,Lopez Machaen Paulina,7.8,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,22.2,1,1,20261113,Huerta Luna Sofia De La Paz,28,2,0
+375,R5,2,F,4,R5-2-F4,20261023,20261028,20261030,Lopez Machaen Paulina,6.3,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,20.5,1,1,20261113,Huerta Luna Sofia De La Paz,28,2,1
+376,R5,2,F,5,R5-2-F5,20261023,20261029,20261030,Lopez Machaen Paulina,2.1,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,17.7,1,1,20261113,Huerta Luna Sofia De La Paz,25.4,2,1
+377,R5,2,F,6,R5-2-F6,20261023,20261029,20261030,Lopez Machaen Paulina,4.9,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,21.1,1,1,20261113,Huerta Luna Sofia De La Paz,34,2,1
+378,R5,2,F,7,R5-2-F7,20261023,20261030,20261030,Lopez Machaen Paulina,3.1,0,1,20261106,Rodriguez Rodriguez Christian De Jesus,20.6,1,1,20261113,Huerta Luna Sofia De La Paz,30.5,2,1
+379,R5,3,G,1,R5-3-G1,20261023,20261029,20261030,Salcedo Alferez Jessica Noemi,3.4,0,1,20261106,Lopez Machaen Paulina,12.5,0,1,20261113,Rodriguez Rodriguez Christian De Jesus,14.8,1,1
+380,R5,3,G,2,R5-3-G2,20261023,20261030,20261030,Salcedo Alferez Jessica Noemi,1.3,0,1,20261106,Lopez Machaen Paulina,16.4,0,1,20261113,Rodriguez Rodriguez Christian De Jesus,25.4,2,1
+381,R5,3,G,3,R5-3-G3,20261023,20261029,20261030,Salcedo Alferez Jessica Noemi,5.5,0,1,20261106,Lopez Machaen Paulina,17.9,1,1,20261113,Rodriguez Rodriguez Christian De Jesus,29,2,1
+382,R5,3,G,4,R5-3-G4,20261023,20261030,20261030,Salcedo Alferez Jessica Noemi,1.5,0,1,20261106,Lopez Machaen Paulina,13,0,1,20261113,Rodriguez Rodriguez Christian De Jesus,23,1,1
+383,R5,3,G,5,R5-3-G5,20261023,20261029,20261030,Salcedo Alferez Jessica Noemi,2.4,0,1,20261106,Lopez Machaen Paulina,20.7,1,1,20261113,Rodriguez Rodriguez Christian De Jesus,23,2,1
+384,R5,3,G,6,R5-3-G6,20261023,20261030,20261030,Salcedo Alferez Jessica Noemi,4.3,0,1,20261106,Lopez Machaen Paulina,13.9,1,1,20261113,Rodriguez Rodriguez Christian De Jesus,32.7,2,1
+385,R5,3,G,7,R5-3-G7,20261023,20261030,20261030,Salcedo Alferez Jessica Noemi,1.8,0,0,20261106,Lopez Machaen Paulina,14.3,0,0,20261113,Rodriguez Rodriguez Christian De Jesus,18.4,1,0
+386,R5,3,H,1,R5-3-H1,20261023,20261029,20261030,Salcedo Alferez Jessica Noemi,5.9,0,1,20261106,Lopez Machaen Paulina,18.6,1,1,20261113,Rodriguez Rodriguez Christian De Jesus,24,1,1
+387,R5,3,H,2,R5-3-H2,20261023,20261029,20261030,Salcedo Alferez Jessica Noemi,2.9,0,1,20261106,Lopez Machaen Paulina,16.6,1,1,20261113,Rodriguez Rodriguez Christian De Jesus,22.5,2,1
+388,R5,3,H,3,R5-3-H3,20261023,20261028,20261030,Salcedo Alferez Jessica Noemi,4.9,0,1,20261106,Lopez Machaen Paulina,15.3,0,1,20261113,Rodriguez Rodriguez Christian De Jesus,17.9,2,1
+389,R5,3,H,4,R5-3-H4,20261023,20261030,20261030,Salcedo Alferez Jessica Noemi,3.1,0,1,20261106,Lopez Machaen Paulina,18.5,0,1,20261113,Rodriguez Rodriguez Christian De Jesus,24.8,1,1
+390,R5,3,H,5,R5-3-H5,20261023,20261029,20261030,Salcedo Alferez Jessica Noemi,3.8,0,1,20261106,Lopez Machaen Paulina,21.7,1,1,20261113,Rodriguez Rodriguez Christian De Jesus,30.1,2,1
+391,R5,3,H,6,R5-3-H6,20261023,20261029,20261030,Salcedo Alferez Jessica Noemi,3.9,0,1,20261106,Lopez Machaen Paulina,14.5,0,1,20261113,Rodriguez Rodriguez Christian De Jesus,18.2,2,1
+392,R5,3,H,7,R5-3-H7,20261023,20261029,20261030,Salcedo Alferez Jessica Noemi,3.9,0,1,20261106,Lopez Machaen Paulina,15.7,0,1,20261113,Rodriguez Rodriguez Christian De Jesus,17.8,1,1
+393,R5,3,I,1,R5-3-I1,20261023,20261030,20261030,Salcedo Alferez Jessica Noemi,3,0,1,20261106,Lopez Machaen Paulina,18.5,0,1,20261113,Rodriguez Rodriguez Christian De Jesus,24.2,1,1
+394,R5,3,I,2,R5-3-I2,20261023,20261029,20261030,Salcedo Alferez Jessica Noemi,3.5,0,1,20261106,Lopez Machaen Paulina,15.4,0,1,20261113,Rodriguez Rodriguez Christian De Jesus,19.6,2,1
+395,R5,3,I,3,R5-3-I3,20261023,20261029,20261030,Salcedo Alferez Jessica Noemi,3.3,0,1,20261106,Lopez Machaen Paulina,8.7,0,1,20261113,Rodriguez Rodriguez Christian De Jesus,10,1,1
+396,R5,3,I,4,R5-3-I4,20261023,20261029,20261030,Salcedo Alferez Jessica Noemi,3.2,0,1,20261106,Lopez Machaen Paulina,18.6,1,1,20261113,Rodriguez Rodriguez Christian De Jesus,32.4,2,1
+397,R5,3,I,5,R5-3-I5,20261023,20261030,20261030,Salcedo Alferez Jessica Noemi,2.9,0,1,20261106,Lopez Machaen Paulina,16.8,1,1,20261113,Rodriguez Rodriguez Christian De Jesus,24.7,2,1
+398,R5,3,I,6,R5-3-I6,20261023,20261031,20261030,Salcedo Alferez Jessica Noemi,NA,NA,1,20261106,Lopez Machaen Paulina,13.7,0,1,20261113,Rodriguez Rodriguez Christian De Jesus,18,1,1
+399,R5,3,I,7,R5-3-I7,20261023,20261031,20261030,Salcedo Alferez Jessica Noemi,NA,NA,1,20261106,Lopez Machaen Paulina,17.9,0,1,20261113,Rodriguez Rodriguez Christian De Jesus,30,2,1
+400,R5,4,J,1,R5-4-J1,20261023,20261029,20261030,Salcedo Alferez Jessica Noemi,4.6,0,1,20261106,Lopez Machaen Paulina,22.6,1,1,20261113,Rodriguez Rodriguez Christian De Jesus,36.6,2,1
+401,R5,4,J,2,R5-4-J2,20261023,20261028,20261030,Salcedo Alferez Jessica Noemi,4.5,0,0,20261106,Lopez Machaen Paulina,14.2,0,0,20261113,Rodriguez Rodriguez Christian De Jesus,16.5,1,0
+402,R5,4,J,3,R5-4-J3,20261023,20261030,20261030,Salcedo Alferez Jessica Noemi,3,0,1,20261106,Lopez Machaen Paulina,14.4,0,1,20261113,Rodriguez Rodriguez Christian De Jesus,15.9,1,1
+403,R5,4,J,4,R5-4-J4,20261023,20261030,20261030,Salcedo Alferez Jessica Noemi,3.6,0,1,20261106,Lopez Machaen Paulina,18.9,0,0,20261113,Rodriguez Rodriguez Christian De Jesus,22.9,1,0
+404,R5,4,J,5,R5-4-J5,20261023,20261028,20261030,Salcedo Alferez Jessica Noemi,4.5,0,1,20261106,Lopez Machaen Paulina,13,0,1,20261113,Rodriguez Rodriguez Christian De Jesus,13.4,1,1
+405,R5,4,J,6,R5-4-J6,20261023,20261029,20261030,Salcedo Alferez Jessica Noemi,4.5,0,1,20261106,Lopez Machaen Paulina,20.8,1,1,20261113,Rodriguez Rodriguez Christian De Jesus,26.8,1,1
+406,R5,4,J,7,R5-4-J7,20261023,20261028,20261030,Salcedo Alferez Jessica Noemi,4.6,0,1,20261106,Lopez Machaen Paulina,20.4,1,1,20261113,Rodriguez Rodriguez Christian De Jesus,25.9,1,1
+407,R5,4,K,1,R5-4-K1,20261023,20261029,20261030,Salcedo Alferez Jessica Noemi,4,0,1,20261106,Lopez Machaen Paulina,13.8,0,1,20261113,Rodriguez Rodriguez Christian De Jesus,19,1,1
+408,R5,4,K,2,R5-4-K2,20261023,20261029,20261030,Salcedo Alferez Jessica Noemi,4.3,0,1,20261106,Lopez Machaen Paulina,14.7,0,1,20261113,Rodriguez Rodriguez Christian De Jesus,18.9,1,1
+409,R5,4,K,3,R5-4-K3,20261023,20261030,20261030,Salcedo Alferez Jessica Noemi,3,0,1,20261106,Lopez Machaen Paulina,15.9,1,1,20261113,Rodriguez Rodriguez Christian De Jesus,21.5,2,1
+410,R5,4,K,4,R5-4-K4,20261023,20261029,20261030,Salcedo Alferez Jessica Noemi,3.2,0,1,20261106,Lopez Machaen Paulina,15.4,0,1,20261113,Rodriguez Rodriguez Christian De Jesus,19.1,2,1
+411,R5,4,K,5,R5-4-K5,20261023,20261030,20261030,Salcedo Alferez Jessica Noemi,1,0,1,20261106,Lopez Machaen Paulina,13.5,0,1,20261113,Rodriguez Rodriguez Christian De Jesus,15.9,1,1
+412,R5,4,K,6,R5-4-K6,20261023,20261029,20261030,Salcedo Alferez Jessica Noemi,4.2,0,1,20261106,Lopez Machaen Paulina,20.4,1,1,20261113,Rodriguez Rodriguez Christian De Jesus,29.1,2,1
+413,R5,4,K,7,R5-4-K7,20261023,20261029,20261030,Salcedo Alferez Jessica Noemi,4.2,0,1,20261106,Lopez Machaen Paulina,19.3,1,1,20261113,Rodriguez Rodriguez Christian De Jesus,29.1,1,1
+414,R5,4,L,1,R5-4-L1,20261023,20261030,20261030,Salcedo Alferez Jessica Noemi,2.1,0,1,20261106,Lopez Machaen Paulina,14.6,0,1,20261113,Rodriguez Rodriguez Christian De Jesus,21.5,2,1
+415,R5,4,L,2,R5-4-L2,20261023,20261029,20261030,Salcedo Alferez Jessica Noemi,6,0,1,20261106,Lopez Machaen Paulina,26.7,1,1,20261113,Rodriguez Rodriguez Christian De Jesus,45.4,3,1
+416,R5,4,L,3,R5-4-L3,20261023,20261030,20261030,Salcedo Alferez Jessica Noemi,1.6,0,1,20261106,Lopez Machaen Paulina,25.8,1,1,20261113,Rodriguez Rodriguez Christian De Jesus,45.6,2,1
+417,R5,4,L,4,R5-4-L4,20261023,20261030,20261030,Salcedo Alferez Jessica Noemi,2.5,0,1,20261106,Lopez Machaen Paulina,15.2,0,1,20261113,Rodriguez Rodriguez Christian De Jesus,19.1,1,0
+418,R5,4,L,5,R5-4-L5,20261023,N,20261030,Salcedo Alferez Jessica Noemi,NA,NA,0,20261106,Lopez Machaen Paulina,NA,NA,0,20261113,Rodriguez Rodriguez Christian De Jesus,NA,NA,1
+419,R5,4,L,6,R5-4-L6,20261023,N,20261030,Salcedo Alferez Jessica Noemi,NA,NA,0,20261106,Lopez Machaen Paulina,NA,NA,0,20261113,Rodriguez Rodriguez Christian De Jesus,NA,NA,0
+420,R5,4,L,7,R5-4-L7,20261023,20261105,20261030,Salcedo Alferez Jessica Noemi,NA,NA,0,20261106,Lopez Machaen Paulina,0.2,0,0,20261113,Rodriguez Rodriguez Christian De Jesus,3.5,0,0
+421,R6,1,A,1,R6-1-A1,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,3.9,0,0,20261106,Villicaña Vazquez Andrea,16,0,1,20261113,Garcia Martinez Karen Beatriz,20.5,1,0
+422,R6,1,A,2,R6-1-A2,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,3.6,0,0,20261106,Villicaña Vazquez Andrea,24,0,1,20261113,Garcia Martinez Karen Beatriz,19.6,1,0
+423,R6,1,A,3,R6-1-A3,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,5.3,0,1,20261106,Villicaña Vazquez Andrea,17.6,1,1,20261113,Garcia Martinez Karen Beatriz,30.8,2,0
+424,R6,1,A,4,R6-1-A4,20261023,20261028,20261030,Garcia Martinez Karen Beatriz,5.3,0,1,20261106,Villicaña Vazquez Andrea,8.8,0,1,20261113,Garcia Martinez Karen Beatriz,23.4,2,0
+425,R6,1,A,5,R6-1-A5,20261023,20261030,20261030,Garcia Martinez Karen Beatriz,2.1,0,0,20261106,Villicaña Vazquez Andrea,12,0,1,20261113,Garcia Martinez Karen Beatriz,10,0,0
+426,R6,1,A,6,R6-1-A6,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,2.9,0,1,20261106,Villicaña Vazquez Andrea,13.3,1,1,20261113,Garcia Martinez Karen Beatriz,22.1,2,1
+427,R6,1,A,7,R6-1-A7,20261023,20261104,20261030,Garcia Martinez Karen Beatriz,NA,NA,1,20261106,Villicaña Vazquez Andrea,3,0,1,20261113,Garcia Martinez Karen Beatriz,12.4,1,1
+428,R6,1,B,1,R6-1-B1,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,3.7,0,1,20261106,Villicaña Vazquez Andrea,13,0,1,20261113,Garcia Martinez Karen Beatriz,17.8,2,1
+429,R6,1,B,2,R6-1-B2,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,5,0,1,20261106,Villicaña Vazquez Andrea,17.8,1,1,20261113,Garcia Martinez Karen Beatriz,27.5,2,1
+430,R6,1,B,3,R6-1-B3,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,3.7,0,1,20261106,Villicaña Vazquez Andrea,15,1,1,20261113,Garcia Martinez Karen Beatriz,24.9,2,1
+431,R6,1,B,4,R6-1-B4,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,4.2,0,1,20261106,Villicaña Vazquez Andrea,16,1,1,20261113,Garcia Martinez Karen Beatriz,23.5,2,1
+432,R6,1,B,5,R6-1-B5,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,5.5,0,1,20261106,Villicaña Vazquez Andrea,19.3,1,1,20261113,Garcia Martinez Karen Beatriz,30.5,2,1
+433,R6,1,B,6,R6-1-B6,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,4.6,0,1,20261106,Villicaña Vazquez Andrea,20,1,1,20261113,Garcia Martinez Karen Beatriz,30,2,1
+434,R6,1,B,7,R6-1-B7,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,3.1,0,1,20261106,Villicaña Vazquez Andrea,13,0,1,20261113,Garcia Martinez Karen Beatriz,17,2,1
+435,R6,1,C,1,R6-1-C1,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,5,0,1,20261106,Villicaña Vazquez Andrea,25,1,1,20261113,Garcia Martinez Karen Beatriz,41,2,1
+436,R6,1,C,2,R6-1-C2,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,6.5,0,1,20261106,Villicaña Vazquez Andrea,23,1,1,20261113,Garcia Martinez Karen Beatriz,40,2,1
+437,R6,1,C,3,R6-1-C3,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,3.3,0,0,20261106,Villicaña Vazquez Andrea,16,0,1,20261113,Garcia Martinez Karen Beatriz,23.1,1,1
+438,R6,1,C,4,R6-1-C4,20261023,20261030,20261030,Garcia Martinez Karen Beatriz,2.9,0,0,20261106,Villicaña Vazquez Andrea,17.4,1,1,20261113,Garcia Martinez Karen Beatriz,23.8,1,0
+439,R6,1,C,5,R6-1-C5,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,4.1,0,1,20261106,Villicaña Vazquez Andrea,19,1,1,20261113,Garcia Martinez Karen Beatriz,29,2,1
+440,R6,1,C,6,R6-1-C6,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,3.7,0,1,20261106,Villicaña Vazquez Andrea,15.7,0,1,20261113,Garcia Martinez Karen Beatriz,19.2,2,0
+441,R6,1,C,7,R6-1-C7,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,4,0,1,20261106,Villicaña Vazquez Andrea,13.5,0,1,20261113,Garcia Martinez Karen Beatriz,17.5,1,0
+442,R6,2,D,1,R6-2-D1,20261023,20261030,20261030,Garcia Martinez Karen Beatriz,3.3,0,1,20261106,Villicaña Vazquez Andrea,17,1,1,20261113,Garcia Martinez Karen Beatriz,26.3,2,1
+443,R6,2,D,2,R6-2-D2,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,5.4,0,1,20261106,Villicaña Vazquez Andrea,18,0,1,20261113,Garcia Martinez Karen Beatriz,26.1,2,1
+444,R6,2,D,3,R6-2-D3,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,5.6,0,1,20261106,Villicaña Vazquez Andrea,15.5,0,1,20261113,Garcia Martinez Karen Beatriz,23.3,1,1
+445,R6,2,D,4,R6-2-D4,20261023,20261030,20261030,Garcia Martinez Karen Beatriz,3.1,0,1,20261106,Villicaña Vazquez Andrea,14,1,1,20261113,Garcia Martinez Karen Beatriz,32.1,2,1
+446,R6,2,D,5,R6-2-D5,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,4.6,0,1,20261106,Villicaña Vazquez Andrea,11,1,1,20261113,Garcia Martinez Karen Beatriz,18.5,2,1
+447,R6,2,D,6,R6-2-D6,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,4,0,1,20261106,Villicaña Vazquez Andrea,14,1,1,20261113,Garcia Martinez Karen Beatriz,19.5,2,1
+448,R6,2,D,7,R6-2-D7,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,5.3,0,1,20261106,Villicaña Vazquez Andrea,21.2,1,1,20261113,Garcia Martinez Karen Beatriz,32.6,2,1
+449,R6,2,E,1,R6-2-E1,20261023,N,20261030,Garcia Martinez Karen Beatriz,NA,NA,1,20261106,Villicaña Vazquez Andrea,NA,NA,1,20261113,Garcia Martinez Karen Beatriz,NA,NA,1
+450,R6,2,E,2,R6-2-E2,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,4,0,1,20261106,Villicaña Vazquez Andrea,12.5,0,1,20261113,Garcia Martinez Karen Beatriz,16.9,2,1
+451,R6,2,E,3,R6-2-E3,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,4.3,0,1,20261106,Villicaña Vazquez Andrea,8.5,0,1,20261113,Garcia Martinez Karen Beatriz,19.1,2,1
+452,R6,2,E,4,R6-2-E4,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,3.5,0,1,20261106,Villicaña Vazquez Andrea,11,0,1,20261113,Garcia Martinez Karen Beatriz,20.1,2,1
+453,R6,2,E,5,R6-2-E5,20261023,20261028,20261030,Garcia Martinez Karen Beatriz,7.1,0,0,20261106,Villicaña Vazquez Andrea,18.3,1,0,20261113,Garcia Martinez Karen Beatriz,24.5,1,0
+454,R6,2,E,6,R6-2-E6,20261023,20261028,20261030,Garcia Martinez Karen Beatriz,5,0,1,20261106,Villicaña Vazquez Andrea,13.4,0,1,20261113,Garcia Martinez Karen Beatriz,16.5,2,1
+455,R6,2,E,7,R6-2-E7,20261023,N,20261030,Garcia Martinez Karen Beatriz,NA,NA,1,20261106,Villicaña Vazquez Andrea,NA,NA,0,20261113,Garcia Martinez Karen Beatriz,NA,NA,1
+456,R6,2,F,1,R6-2-F1,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,3.5,0,1,20261106,Villicaña Vazquez Andrea,15.5,0,1,20261113,Garcia Martinez Karen Beatriz,19.9,1,0
+457,R6,2,F,2,R6-2-F2,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,4,0,1,20261106,Villicaña Vazquez Andrea,11,0,1,20261113,Garcia Martinez Karen Beatriz,12.9,1,1
+458,R6,2,F,3,R6-2-F3,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,2.9,0,1,20261106,Villicaña Vazquez Andrea,11.1,0,1,20261113,Garcia Martinez Karen Beatriz,19,2,1
+459,R6,2,F,4,R6-2-F4,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,5.5,0,1,20261106,Villicaña Vazquez Andrea,17.4,1,1,20261113,Garcia Martinez Karen Beatriz,25,2,1
+460,R6,2,F,5,R6-2-F5,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,5,0,1,20261106,Villicaña Vazquez Andrea,18,1,1,20261113,Garcia Martinez Karen Beatriz,23.6,2,1
+461,R6,2,F,6,R6-2-F6,20261023,20261029,20261030,Garcia Martinez Karen Beatriz,7.8,0,1,20261106,Villicaña Vazquez Andrea,26.6,1,1,20261113,Garcia Martinez Karen Beatriz,33.7,2,1
+462,R6,2,F,7,R6-2-F7,20261023,20261028,20261030,Garcia Martinez Karen Beatriz,6.5,0,1,20261106,Villicaña Vazquez Andrea,16,1,1,20261113,Garcia Martinez Karen Beatriz,24.9,2,1
+463,R6,3,G,1,R6-3-G1,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,3.5,0,1,20261106,Garcia Martinez Karen Beatriz,17.1,1,1,20261113,Ponce Rocillo Haggit Regina,20,2,1
+464,R6,3,G,2,R6-3-G2,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,4.2,0,1,20261106,Garcia Martinez Karen Beatriz,18.9,1,1,20261113,Ponce Rocillo Haggit Regina,27,2,1
+465,R6,3,G,3,R6-3-G3,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,4.9,0,1,20261106,Garcia Martinez Karen Beatriz,18.5,1,1,20261113,Ponce Rocillo Haggit Regina,25,2,1
+466,R6,3,G,4,R6-3-G4,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,4.5,0,1,20261106,Garcia Martinez Karen Beatriz,16,0,1,20261113,Ponce Rocillo Haggit Regina,21.3,2,1
+467,R6,3,G,5,R6-3-G5,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,4.5,0,1,20261106,Garcia Martinez Karen Beatriz,27.5,1,1,20261113,Ponce Rocillo Haggit Regina,40.1,2,0
+468,R6,3,G,6,R6-3-G6,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,6,0,1,20261106,Garcia Martinez Karen Beatriz,22.4,1,1,20261113,Ponce Rocillo Haggit Regina,37.2,2,1
+469,R6,3,G,7,R6-3-G7,20261023,20261028,20261030,Ramirez Mendoza Juan Carlos,5.4,0,1,20261106,Garcia Martinez Karen Beatriz,14.1,1,0,20261113,Ponce Rocillo Haggit Regina,18.3,2,0
+470,R6,3,H,1,R6-3-H1,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,2.9,0,1,20261106,Garcia Martinez Karen Beatriz,13.5,0,0,20261113,Ponce Rocillo Haggit Regina,15,1,0
+471,R6,3,H,2,R6-3-H2,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,3.5,0,1,20261106,Garcia Martinez Karen Beatriz,11.4,0,1,20261113,Ponce Rocillo Haggit Regina,12.1,0,0
+472,R6,3,H,3,R6-3-H3,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,4.5,0,1,20261106,Garcia Martinez Karen Beatriz,13.2,0,1,20261113,Ponce Rocillo Haggit Regina,16.7,2,0
+473,R6,3,H,4,R6-3-H4,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,4.6,0,1,20261106,Garcia Martinez Karen Beatriz,10.7,0,1,20261113,Ponce Rocillo Haggit Regina,13,1,0
+474,R6,3,H,5,R6-3-H5,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,5,0,1,20261106,Garcia Martinez Karen Beatriz,15.4,1,1,20261113,Ponce Rocillo Haggit Regina,23.1,2,0
+475,R6,3,H,6,R6-3-H6,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,3.5,0,1,20261106,Garcia Martinez Karen Beatriz,12,0,1,20261113,Ponce Rocillo Haggit Regina,15.5,2,0
+476,R6,3,H,7,R6-3-H7,20261023,20261028,20261030,Ramirez Mendoza Juan Carlos,4.6,0,1,20261106,Garcia Martinez Karen Beatriz,12.9,0,1,20261113,Ponce Rocillo Haggit Regina,14.3,2,0
+477,R6,3,I,1,R6-3-I1,20261023,20261030,20261030,Ramirez Mendoza Juan Carlos,2.3,0,1,20261106,Garcia Martinez Karen Beatriz,18.7,1,1,20261113,Ponce Rocillo Haggit Regina,30,2,0
+478,R6,3,I,2,R6-3-I2,20261023,20261101,20261030,Ramirez Mendoza Juan Carlos,NA,NA,1,20261106,Garcia Martinez Karen Beatriz,11.1,0,1,20261113,Ponce Rocillo Haggit Regina,25.5,2,0
+479,R6,3,I,3,R6-3-I3,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,4.5,0,1,20261106,Garcia Martinez Karen Beatriz,16.7,1,1,20261113,Ponce Rocillo Haggit Regina,20.5,1,1
+480,R6,3,I,4,R6-3-I4,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,4.4,0,1,20261106,Garcia Martinez Karen Beatriz,17.3,1,1,20261113,Ponce Rocillo Haggit Regina,27.3,2,1
+481,R6,3,I,5,R6-3-I5,20261023,20261029,20261030,Ramirez Mendoza Juan Carlos,7,0,1,20261106,Garcia Martinez Karen Beatriz,19.8,1,1,20261113,Ponce Rocillo Haggit Regina,29.9,2,1
+482,R6,3,I,6,R6-3-I6,20261023,20261028,20261030,Ramirez Mendoza Juan Carlos,4.9,0,1,20261106,Garcia Martinez Karen Beatriz,10.7,0,1,20261113,Ponce Rocillo Haggit Regina,11.5,2,1
+483,R6,3,I,7,R6-3-I7,20261023,20261030,20261030,Ramirez Mendoza Juan Carlos,0.5,0,1,20261106,Garcia Martinez Karen Beatriz,3.7,0,0,20261113,Ponce Rocillo Haggit Regina,3,0,1
+484,R6,4,J,1,R6-4-J1,20261023,20261029,20261030,Gutierrez Marquez Elisa Paulina,2.9,0,1,20261106,Garcia Martinez Karen Beatriz,16,1,1,20261113,Ponce Rocillo Haggit Regina,11.4,2,1
+485,R6,4,J,2,R6-4-J2,20261023,20261029,20261030,Gutierrez Marquez Elisa Paulina,3.6,0,0,20261106,Garcia Martinez Karen Beatriz,12.5,0,0,20261113,Ponce Rocillo Haggit Regina,3.5,1,0
+486,R6,4,J,3,R6-4-J3,20261023,20261028,20261030,Gutierrez Marquez Elisa Paulina,4.2,0,1,20261106,Garcia Martinez Karen Beatriz,15.7,0,1,20261113,Ponce Rocillo Haggit Regina,8,2,0
+487,R6,4,J,4,R6-4-J4,20261023,20261029,20261030,Gutierrez Marquez Elisa Paulina,4.6,0,1,20261106,Garcia Martinez Karen Beatriz,17.6,1,1,20261113,Ponce Rocillo Haggit Regina,22.5,2,0
+488,R6,4,J,5,R6-4-J5,20261023,20261029,20261030,Gutierrez Marquez Elisa Paulina,4.6,0,1,20261106,Garcia Martinez Karen Beatriz,17.6,0,1,20261113,Ponce Rocillo Haggit Regina,22.9,1,0
+489,R6,4,J,6,R6-4-J6,20261023,20261028,20261030,Gutierrez Marquez Elisa Paulina,4.9,0,1,20261106,Garcia Martinez Karen Beatriz,14.5,0,1,20261113,Ponce Rocillo Haggit Regina,16,2,0
+490,R6,4,J,7,R6-4-J7,20261023,20261030,20261030,Gutierrez Marquez Elisa Paulina,0.9,0,1,20261106,Garcia Martinez Karen Beatriz,13,0,1,20261113,Ponce Rocillo Haggit Regina,22.7,2,0
+491,R6,4,K,1,R6-4-K1,20261023,20261028,20261030,Gutierrez Marquez Elisa Paulina,4.1,0,1,20261108,Garcia Martinez Karen Beatriz,13.1,1,1,20261113,Ponce Rocillo Haggit Regina,18.1,1,0
+492,R6,4,K,2,R6-4-K2,20261023,20261028,20261030,Gutierrez Marquez Elisa Paulina,4.6,0,1,20261108,Garcia Martinez Karen Beatriz,16.3,1,1,20261113,Ponce Rocillo Haggit Regina,19.5,1,1
+493,R6,4,K,3,R6-4-K3,20261023,20261029,20261030,Gutierrez Marquez Elisa Paulina,6.2,0,1,20261108,Garcia Martinez Karen Beatriz,31.2,2,1,20261113,Ponce Rocillo Haggit Regina,41.7,3,0
+494,R6,4,K,4,R6-4-K4,20261023,20261029,20261030,Gutierrez Marquez Elisa Paulina,4.9,0,1,20261108,Garcia Martinez Karen Beatriz,20.8,1,1,20261113,Ponce Rocillo Haggit Regina,26.6,2,0
+495,R6,4,K,5,R6-4-K5,20261023,20261028,20261030,Gutierrez Marquez Elisa Paulina,4.3,0,1,20261108,Garcia Martinez Karen Beatriz,13.5,1,1,20261113,Ponce Rocillo Haggit Regina,15.8,2,1
+496,R6,4,K,6,R6-4-K6,20261023,20261029,20261030,Gutierrez Marquez Elisa Paulina,3.5,0,1,20261108,Garcia Martinez Karen Beatriz,18.7,1,1,20261113,Ponce Rocillo Haggit Regina,24,2,1
+497,R6,4,K,7,R6-4-K7,20261023,20261030,20261030,Gutierrez Marquez Elisa Paulina,1.5,0,1,20261106,Garcia Martinez Karen Beatriz,13.2,0,1,20261113,Ponce Rocillo Haggit Regina,26.4,2,1
+498,R6,4,L,1,R6-4-L1,20261023,N,20261030,Gutierrez Marquez Elisa Paulina,NA,NA,1,20261106,Garcia Martinez Karen Beatriz,NA,NA,1,20261113,Ponce Rocillo Haggit Regina,NA,NA,1
+499,R6,4,L,2,R6-4-L2,20261023,20261029,20261030,Gutierrez Marquez Elisa Paulina,5.5,0,1,20261106,Garcia Martinez Karen Beatriz,19.4,1,1,20261113,Ponce Rocillo Haggit Regina,32.6,2,1
+500,R6,4,L,3,R6-4-L3,20261023,20261030,20261030,Gutierrez Marquez Elisa Paulina,0.1,0,1,20261106,Garcia Martinez Karen Beatriz,21,1,1,20261113,Ponce Rocillo Haggit Regina,38.5,2,1
+501,R6,4,L,4,R6-4-L4,20261023,20261029,20261030,Gutierrez Marquez Elisa Paulina,4.1,0,0,20261106,Garcia Martinez Karen Beatriz,16.3,0,0,20261113,Ponce Rocillo Haggit Regina,21.9,2,0
+502,R6,4,L,5,R6-4-L5,20261023,N,20261030,Gutierrez Marquez Elisa Paulina,NA,NA,0,20261106,Garcia Martinez Karen Beatriz,NA,NA,0,20261113,Ponce Rocillo Haggit Regina,NA,NA,1
+503,R6,4,L,6,R6-4-L6,20261023,N,20261030,Gutierrez Marquez Elisa Paulina,NA,NA,0,20261106,Garcia Martinez Karen Beatriz,NA,NA,0,20261113,Ponce Rocillo Haggit Regina,NA,NA,0
+504,R6,4,L,7,R6-4-L7,20261023,N,20261030,Gutierrez Marquez Elisa Paulina,NA,NA,0,20261106,Garcia Martinez Karen Beatriz,NA,NA,0,20261113,Ponce Rocillo Haggit Regina,NA,NA,0
