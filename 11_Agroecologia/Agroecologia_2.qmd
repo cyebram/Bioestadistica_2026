@@ -1,0 +1,187 @@
+---
+title: "Agroecología"
+format: 
+  html:
+    grid: 
+      body-width: 1000px
+---
+
+```{=html}
+<style>
+main.content {
+text-align: justify}
+</style>
+```
+
+```{r}
+#| label: load-packages
+#| warning: false
+#| message: false
+#| code-fold: true
+
+library(tidyverse)
+library(ggthemes)
+library(RColorBrewer)
+library(corrplot)
+library(kableExtra)
+library(MuMIn)
+library(DHARMa)
+library(lme4)
+library(lmerTest)
+library(bestNormalize)
+library(emmeans)
+library(multcomp)
+```
+
+
+
+
+# Cargar datos
+
+```{r}
+#| code-fold: true
+
+M3_raw <- read.csv("data_output/M3.csv")
+glimpse(M3_raw)
+
+M3_control <- M3_raw |> filter(Frass.Concentration == 0, Frass.Type == "3.Seco") |> mutate(Frass.Type = "1.Control")
+
+M3 <- M3_raw |> filter(Frass.Concentration != 0) |> bind_rows(M3_control) |> 
+  mutate(Soil.Concentration.Factor = factor(Soil.Concentration), Frass.Concentration.Factor = factor(Frass.Concentration), Frass.Type = factor(Frass.Type))
+
+
+estadisticas_soil <- M3 |> 
+  group_by(Soil.Concentration.Factor) |> 
+  summarise(
+    observaciones = n(),
+    M3_height_mean = mean(M3_height_cm, na.rm = TRUE),
+    M3_height_sd = sd(M3_height_cm, na.rm = TRUE)
+  ) 
+
+estadisticas_frass.con <- M3 |> 
+  group_by(Frass.Concentration.Factor) |> 
+  summarise(
+    observaciones = n(),
+    M3_height_mean = mean(M3_height_cm, na.rm = TRUE),
+    M3_height_sd = sd(M3_height_cm, na.rm = TRUE)
+  ) 
+
+
+estadisticas_frass.type <- M3 |> 
+  group_by(Frass.Type) |> 
+  summarise(
+    observaciones = n(),
+    M3_height_mean = mean(M3_height_cm, na.rm = TRUE),
+    M3_height_sd = sd(M3_height_cm, na.rm = TRUE)
+  ) 
+
+
+```
+```{r}
+ggplot(M3)+ 
+  geom_density(aes(M3_height_cm), fill ="#22AAA2", alpha = 0.6)+
+  theme_bw()
+```
+
+
+
+
+
+# Height_cm vs Soil.Concentration
+
+```{r}
+ggplot(M3) +
+  geom_point(aes(Soil.Concentration, M3_height_cm, color =Frass.Type), size = 2.5)+
+  theme_bw()
+```
+
+
+```{r}
+ggplot(M3) +
+  geom_boxplot(aes(Soil.Concentration.Factor, M3_height_cm, color =Soil.Concentration.Factor), show.legend = FALSE)+
+  geom_point(data = estadisticas_soil, aes(Soil.Concentration.Factor, M3_height_mean, color = Soil.Concentration.Factor), size = 2.5, show.legend = FALSE)+
+  theme_bw()
+```
+
+
+
+
+```{r}
+Soil.aov <- aov(M3_height_cm ~ Soil.Concentration.Factor, data = M3)
+
+summary(Soil.aov)
+```
+
+
+# Height_cm vs Frass.Concentration
+
+```{r}
+ggplot(M3) +
+  geom_point(aes(Frass.Concentration, M3_height_cm, color =Frass.Type), size = 2.5)+
+  theme_bw()
+```
+
+
+```{r}
+ggplot(M3) +
+  geom_boxplot(aes(Frass.Concentration.Factor, M3_height_cm, color =Frass.Concentration.Factor), show.legend = FALSE)+
+  geom_point(data = estadisticas_frass.con, aes(Frass.Concentration.Factor, M3_height_mean, color = Frass.Concentration.Factor), size = 2.5, show.legend = FALSE)+
+  theme_bw()
+```
+
+
+
+
+```{r}
+Frass.con.aov <- aov(M3_height_cm ~ Frass.Concentration.Factor, data = M3)
+
+summary(Frass.con.aov)
+
+Frass.con.tukey <- glht(Frass.con.aov, linfct = mcp(Frass.Concentration.Factor = "Tukey"))
+summary(Frass.con.tukey)
+
+```
+
+
+
+
+# Height_cm vs Frass.Type
+
+```{r}
+ggplot(M3) +
+  geom_point(aes(Frass.Type, M3_height_cm, color =Frass.Type), size = 2.5)+
+  theme_bw()
+```
+
+
+```{r}
+ggplot(M3) +
+  geom_boxplot(aes(Frass.Type, M3_height_cm, color =Frass.Type), show.legend = FALSE)+
+  geom_point(data = estadisticas_frass.type, aes(Frass.Type, M3_height_mean, color = Frass.Type), size = 2.5, show.legend = FALSE)+
+  theme_bw()
+```
+
+
+
+
+```{r}
+Frass.type.aov <- aov(M3_height_cm ~ Frass.Type, data = M3)
+
+summary(Frass.type.aov)
+
+
+Frass.type.tukey <- glht(Frass.type.aov, linfct = mcp(Frass.Type = "Tukey"))
+summary(Frass.type.tukey)
+
+
+```
+
+
+```{r}
+ggplot(M3)+
+  geom_boxplot(aes(Frass.Concentration.Factor, M3_height_cm, color = Frass.Type))+
+  theme_bw()
+  
+  
+```
+

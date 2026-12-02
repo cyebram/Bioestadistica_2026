@@ -1,0 +1,555 @@
+---
+title: "Agroecología"
+format: 
+  html:
+    grid: 
+      body-width: 1000px
+---
+
+```{=html}
+<style>
+main.content {
+text-align: justify}
+</style>
+```
+
+```{r}
+#| label: load-packages
+#| warning: false
+#| message: false
+#| code-fold: true
+
+library(tidyverse)
+library(ggthemes)
+library(RColorBrewer)
+library(corrplot)
+library(kableExtra)
+library(MuMIn)
+library(DHARMa)
+library(lme4)
+library(lmerTest)
+library(bestNormalize)
+library(emmeans)
+library(multcomp)
+```
+
+
+
+# Cargar y limpiar datos
+
+```{r}
+#| code-fold: true
+
+growth_raw <- read.csv("data_input/Maiz_Growth_final.csv")
+meta_raw <- read.csv("data_input/Meta.csv")
+#glimpse(growth_raw)
+#glimpse(meta_raw)
+
+
+
+# Cleaning metadata information
+meta <- meta_raw |> 
+  drop_na(ID) |>
+  filter(Planta == "Maíz") |> 
+  dplyr::select(Concentración.Suelo.Donante.., Frass.MSN, Concentración.Frass.., R1, R2, R3, R4, R5, R6) |> 
+  rename(Soil.Concentration = Concentración.Suelo.Donante..) |> 
+  rename(Frass.Concentration = Concentración.Frass..) |> 
+  rename(Frass.Type = Frass.MSN) |> 
+  pivot_longer(4:9, names_to = "Rep", values_to = "ID") |> 
+  dplyr::select(!Rep) |> 
+  mutate(Frass.Concentration = as.numeric(Frass.Concentration))
+
+growth <- growth_raw |> 
+  dplyr::select(ID, M1_height_cm, M1_collar_leaves, M1_fungi, 
+                    M2_height_cm, M2_collar_leaves, M2_fungi, 
+                    M3_height_cm, M3_collar_leaves, M3_fungi, 
+                    M4_height_cm, M4_collar_leaves, M4_fungi, 
+                    M5_height_cm, M5_collar_leaves, M5_fungi)
+
+
+# Joining growth with meta information
+growth <- growth |> 
+  left_join(meta, join_by(ID)) |> 
+  mutate(Soil.Concentration.Factor = factor(Soil.Concentration), Frass.Concentration.Factor = factor(Frass.Concentration), Frass.Type = factor(Frass.Type)) |> 
+  dplyr::select(ID, Soil.Concentration, Soil.Concentration.Factor, Frass.Type,
+                Frass.Concentration, Frass.Concentration.Factor, M1_height_cm:M5_fungi)
+
+
+
+glimpse(growth)
+
+Soil.Concentration.Colors <- c("0"=  "brown4",  "2.5"= "darkgoldenrod3", "5" = "orange",   "10" = "rosybrown3",  "20" = "violetred3",  "100" = "yellowgreen")
+
+Frass.Type.Colors <-  c("1.Control"= "firebrick2", "2.Húmedo" = "forestgreen",      
+                     "3.Seco"= "khaki4", "4.Autoclavado" = "plum")
+
+Frass.Concentration.Colors <-  c("0"= "palegreen", "1" = "turquoise3", "2" = "goldenrod3", "5" = "brown3", "10" = "steelblue", "20" = "darkslateblue", "100" = "chocolate3")
+
+
+```
+
+# Diseño experimental
+
+
+
+
+# M5
+
+```{r}
+#| code-fold: true
+
+M5_raw <- growth |> dplyr::select(ID:Frass.Concentration.Factor, 
+                              M5_height_cm, M5_collar_leaves, M5_fungi)
+
+M5_raw <- M5_raw |> mutate(M5_fungi.Factor = factor(M5_fungi, labels = c("Ausencia", "Presencia")))
+
+M5_na <- M5_raw |> filter(is.na(M5_height_cm))
+
+M5 <- M5_raw |> filter(!is.na(M5_height_cm))
+
+
+stat_soil_M5 <- M5 |> 
+  group_by(Soil.Concentration.Factor) |> 
+  summarise(
+    observaciones = n(),
+    M5_height_mean = mean(M5_height_cm, na.rm = TRUE),
+    M5_height_sd = sd(M5_height_cm, na.rm = TRUE),
+    M5_q75 = quantile(M5_height_cm, 0.75)
+  ) 
+
+stat_frass.con_M5 <- M5 |> 
+  group_by(Frass.Concentration.Factor) |> 
+  summarise(
+    observaciones = n(),
+    M5_height_mean = mean(M5_height_cm, na.rm = TRUE),
+    M5_height_sd = sd(M5_height_cm, na.rm = TRUE),
+    M5_q75 = quantile(M5_height_cm, 0.75)
+  ) 
+
+
+stat_frass.type_M5 <- M5 |> 
+  group_by(Frass.Type) |> 
+  summarise(
+    observaciones = n(),
+    M5_height_mean = mean(M5_height_cm, na.rm = TRUE),
+    M5_height_sd = sd(M5_height_cm, na.rm = TRUE),
+    M5_q75 = quantile(M5_height_cm, 0.75)
+  ) 
+
+```
+
+
+
+
+
+```{r}
+#| code-fold: true
+#| fig-align: center
+
+ggplot(M5) +
+  geom_density(aes(M5_height_cm), alpha=0.5, fill="#AB123A") +
+  scale_x_continuous(breaks = seq(0, 60, by=10))+
+  labs(
+    title = "Height (cm) - M5",
+    x = "Height (cm)", y = "Density"
+  ) +
+  theme_bw()+
+  theme(
+    plot.title = element_text(size=15, face="bold"),
+    plot.subtitle = element_text(size=13),
+    axis.text.x=element_text(size=12),
+    axis.text.y=element_text(size=12),
+    axis.title.x = element_text(face="bold", size=13),
+    axis.title.y = element_text(face="bold", size=13)
+  )
+
+```
+
+## Height_cm vs Soil.Concentration
+
+
+::: {.panel-tabset}
+
+### Numérico
+
+```{r}
+#| code-fold: true
+#| fig-height: 5
+#| fig-width: 8
+#| fig-align: center
+
+ggplot(M5) +
+  geom_point(aes(Soil.Concentration, M5_height_cm, color=Frass.Type), size = 3) +
+  labs(
+    title = "Height_cm vs Soil.Concentration",
+    x = "Soil Concentration", y = "Height",
+    color = "Frass Type"
+  ) +
+  scale_color_manual(values = Frass.Type.Colors)+
+  theme_bw()+
+  theme(
+    #legend.position="top",
+    #legend.position = c(.95, .95),
+    #legend.justification = c("right", "top"),
+    #legend.box.just = "right",
+    legend.title = element_text(size=13, face="bold"),
+    legend.text = element_text(size=13),
+    plot.title = element_text(size=15, face="bold"),
+    plot.subtitle = element_text(size=13),
+    axis.text.x=element_text(size=12),
+    axis.text.y=element_text(size=12),
+    axis.title.x = element_text(face="bold", size=13),
+    axis.title.y = element_text(face="bold", size=13)
+  )
+```
+
+
+### Factor-Point
+
+```{r}
+#| code-fold: true
+#| fig-height: 5
+#| fig-width: 8
+#| fig-align: center
+
+ggplot(M5) +
+  geom_point(aes(Soil.Concentration.Factor, M5_height_cm, color=Frass.Type), size = 3) +
+  labs(
+    title = "Height_cm vs Soil.Concentration",
+    x = "Soil Concentration", y = "Height",
+    color = "Frass Type"
+  ) +
+  scale_color_manual(values = Frass.Type.Colors)+
+  theme_bw()+
+  theme(
+    #legend.position="top",
+    #legend.position = c(.95, .95),
+    #legend.justification = c("right", "top"),
+    #legend.box.just = "right",
+    legend.title = element_text(size=13, face="bold"),
+    legend.text = element_text(size=13),
+    plot.title = element_text(size=15, face="bold"),
+    plot.subtitle = element_text(size=13),
+    axis.text.x=element_text(size=12),
+    axis.text.y=element_text(size=12),
+    axis.title.x = element_text(face="bold", size=13),
+    axis.title.y = element_text(face="bold", size=13)
+  )
+```
+
+
+### Factor-Boxplot
+
+```{r}
+#| code-fold: true
+#| fig-height: 5
+#| fig-width: 8
+#| fig-align: center
+
+ggplot(M5) +
+  geom_boxplot(aes(Soil.Concentration.Factor, M5_height_cm, color=Soil.Concentration.Factor), show.legend = FALSE) +
+  geom_point(data = stat_soil_M5, aes(Soil.Concentration.Factor, M5_height_mean), color = "firebrick", size = 3)+
+  labs(
+    title = "Height_cm vs Soil.Concentration",
+    x = "Soil Concentration", y = "Height"
+  ) +
+  scale_color_manual(values = Soil.Concentration.Colors)+
+  theme_bw()+
+  theme(
+    #legend.position="top",
+    #legend.position = c(.95, .95),
+    #legend.justification = c("right", "top"),
+    #legend.box.just = "right",
+    legend.title = element_text(size=13, face="bold"),
+    legend.text = element_text(size=13),
+    plot.title = element_text(size=15, face="bold"),
+    plot.subtitle = element_text(size=13),
+    axis.text.x=element_text(size=12),
+    axis.text.y=element_text(size=12),
+    axis.title.x = element_text(face="bold", size=13),
+    axis.title.y = element_text(face="bold", size=13)
+  )
+```
+
+
+### ANOVA
+
+```{r}
+#| code-fold: true
+soil.aov <- aov(M5_height_cm ~ Soil.Concentration.Factor, data = M5)
+
+summary(soil.aov)
+```
+
+### Tukey
+
+```{r}
+#| code-fold: true
+#| fig-height: 5
+#| fig-width: 8
+#| fig-align: center
+
+
+soil.tukey <- glht(soil.aov, linfct = mcp(Soil.Concentration.Factor = "Tukey"))
+summary(soil.tukey)
+
+soil_tukey_labels <- cld(soil.tukey)
+soil_labels <- data.frame(Soil.Concentration.Factor = names(soil_tukey_labels$mcletters$Letters),
+                                      labels = soil_tukey_labels$mcletters$Letters) |> 
+  mutate(Soil.Concentration.Factor = factor(Soil.Concentration.Factor))
+
+soil_labels <- left_join(soil_labels, stat_soil_M5)
+
+
+ggplot(M5) +
+  geom_boxplot(aes(Soil.Concentration.Factor, M5_height_cm, color=Soil.Concentration.Factor), show.legend = FALSE) +
+  geom_point(data = stat_soil_M5, aes(Soil.Concentration.Factor, M5_height_mean), color = "firebrick", size = 3)+
+  geom_text(data = soil_labels, aes(x= Soil.Concentration.Factor, y= M5_q75, label= labels), size=7, vjust = -0.5, hjust = 2)+
+  labs(
+    title = "Height_cm vs Soil.Concentration",
+    x = "Soil Concentration", y = "Height"
+  ) +
+  scale_color_manual(values = Soil.Concentration.Colors)+
+  theme_bw()+
+  theme(
+    #legend.position="top",
+    #legend.position = c(.95, .95),
+    #legend.justification = c("right", "top"),
+    #legend.box.just = "right",
+    legend.title = element_text(size=13, face="bold"),
+    legend.text = element_text(size=13),
+    plot.title = element_text(size=15, face="bold"),
+    plot.subtitle = element_text(size=13),
+    axis.text.x=element_text(size=12),
+    axis.text.y=element_text(size=12),
+    axis.title.x = element_text(face="bold", size=13),
+    axis.title.y = element_text(face="bold", size=13)
+  )
+
+
+
+
+
+```
+
+
+
+
+
+
+:::
+
+
+## Height_cm vs Frass.Concentration
+
+
+::: {.panel-tabset}
+
+### Numérico
+
+```{r}
+#| code-fold: true
+#| fig-height: 5
+#| fig-width: 8
+#| fig-align: center
+
+ggplot(M5) +
+  geom_point(aes(Frass.Concentration, M5_height_cm, color=Frass.Type), size = 3) +
+  labs(
+    title = "Height_cm vs Frass.Concentration",
+    x = "Frass Concentration", y = "Height",
+    color = "Frass Type"
+  ) +
+  scale_color_manual(values = Frass.Type.Colors)+
+  theme_bw()+
+  theme(
+    #legend.position="top",
+    #legend.position = c(.95, .95),
+    #legend.justification = c("right", "top"),
+    #legend.box.just = "right",
+    legend.title = element_text(size=13, face="bold"),
+    legend.text = element_text(size=13),
+    plot.title = element_text(size=15, face="bold"),
+    plot.subtitle = element_text(size=13),
+    axis.text.x=element_text(size=12),
+    axis.text.y=element_text(size=12),
+    axis.title.x = element_text(face="bold", size=13),
+    axis.title.y = element_text(face="bold", size=13)
+  )
+```
+
+
+### Factor-Point
+
+```{r}
+#| code-fold: true
+#| fig-height: 5
+#| fig-width: 8
+#| fig-align: center
+
+ggplot(M5) +
+  geom_point(aes(Frass.Concentration.Factor, M5_height_cm, color=Frass.Type), size = 3) +
+  labs(
+    title = "Height_cm vs Frass.Concentration",
+    x = "Frass Concentration", y = "Height",
+    color = "Frass Type"
+  ) +
+  scale_color_manual(values = Frass.Type.Colors)+
+  theme_bw()+
+  theme(
+    #legend.position="top",
+    #legend.position = c(.95, .95),
+    #legend.justification = c("right", "top"),
+    #legend.box.just = "right",
+    legend.title = element_text(size=13, face="bold"),
+    legend.text = element_text(size=13),
+    plot.title = element_text(size=15, face="bold"),
+    plot.subtitle = element_text(size=13),
+    axis.text.x=element_text(size=12),
+    axis.text.y=element_text(size=12),
+    axis.title.x = element_text(face="bold", size=13),
+    axis.title.y = element_text(face="bold", size=13)
+  )
+```
+
+
+### Factor-Boxplot
+
+```{r}
+#| code-fold: true
+#| fig-height: 5
+#| fig-width: 8
+#| fig-align: center
+
+ggplot(M5) +
+  geom_boxplot(aes(Frass.Concentration.Factor, M5_height_cm, color=Frass.Concentration.Factor), show.legend = FALSE) +
+  geom_point(data = stat_frass.con_M5, aes(Frass.Concentration.Factor, M5_height_mean), color = "firebrick", size = 3)+
+  labs(
+    title = "Height (cm) vs Frass Concentration",
+    x = "Frass Concentration", y = "Height"
+  ) +
+  scale_color_manual(values = Soil.Concentration.Colors)+
+  theme_bw()+
+  theme(
+    #legend.position="top",
+    #legend.position = c(.95, .95),
+    #legend.justification = c("right", "top"),
+    #legend.box.just = "right",
+    legend.title = element_text(size=13, face="bold"),
+    legend.text = element_text(size=13),
+    plot.title = element_text(size=15, face="bold"),
+    plot.subtitle = element_text(size=13),
+    axis.text.x=element_text(size=12),
+    axis.text.y=element_text(size=12),
+    axis.title.x = element_text(face="bold", size=13),
+    axis.title.y = element_text(face="bold", size=13)
+  )
+```
+
+
+### ANOVA
+
+```{r}
+#| code-fold: true
+frass.con.aov <- aov(M5_height_cm ~ Frass.Concentration.Factor, data = M5)
+
+summary(frass.con.aov)
+```
+
+### Tukey
+
+```{r}
+#| code-fold: true
+#| fig-height: 5
+#| fig-width: 8
+#| fig-align: center
+
+
+frass.con.tukey <- glht(frass.con.aov, linfct = mcp(Frass.Concentration.Factor = "Tukey"))
+summary(frass.con.tukey)
+
+frass.con_tukey_labels <- cld(frass.con.tukey)
+frass.con_labels <- data.frame(Frass.Concentration.Factor = names(frass.con_tukey_labels$mcletters$Letters),
+                                      labels = frass.con_tukey_labels$mcletters$Letters) |> 
+  mutate(Frass.Concentration.Factor = factor(Frass.Concentration.Factor))
+
+frass.con_labels <- left_join(frass.con_labels, stat_frass.con_M5)
+
+
+ggplot(M5) +
+  geom_boxplot(aes(Frass.Concentration.Factor, M5_height_cm, color=Frass.Concentration.Factor), show.legend = FALSE) +
+  geom_point(data = stat_frass.con_M5, aes(Frass.Concentration.Factor, M5_height_mean), color = "firebrick", size = 3)+
+  geom_text(data = frass.con_labels, aes(x= Frass.Concentration.Factor, y= M5_q75, label= labels), size=7, vjust = -0.5, hjust = 2)+
+  labs(
+    title = "Height_cm vs Frass.Concentration",
+    x = "Frass Concentration", y = "Height"
+  ) +
+  scale_color_manual(values = Soil.Concentration.Colors)+
+  theme_bw()+
+  theme(
+    #legend.position="top",
+    #legend.position = c(.95, .95),
+    #legend.justification = c("right", "top"),
+    #legend.box.just = "right",
+    legend.title = element_text(size=13, face="bold"),
+    legend.text = element_text(size=13),
+    plot.title = element_text(size=15, face="bold"),
+    plot.subtitle = element_text(size=13),
+    axis.text.x=element_text(size=12),
+    axis.text.y=element_text(size=12),
+    axis.title.x = element_text(face="bold", size=13),
+    axis.title.y = element_text(face="bold", size=13)
+  )
+
+
+
+
+
+```
+
+
+
+
+
+
+:::
+
+
+
+## Fungi
+
+
+```{r}
+#| code-fold: true
+#| fig-height: 5
+#| fig-width: 8
+#| fig-align: center
+
+ggplot(M5) +
+  geom_bar(aes(M5_fungi.Factor, fill=Frass.Type), color="black", show.legend = TRUE) +
+  labs(
+    title = "Fungi",
+    x = "Fungi", y = "Count",
+    fill = "Frass Type"
+  ) +
+  scale_fill_manual(values = Frass.Type.Colors)+
+  theme_bw()+
+  theme(
+    #legend.position="top",
+    #legend.position = c(.95, .95),
+    #legend.justification = c("right", "top"),
+    #legend.box.just = "right",
+    legend.title = element_text(size=13, face="bold"),
+    legend.text = element_text(size=13),
+    plot.title = element_text(size=15, face="bold"),
+    plot.subtitle = element_text(size=13),
+    axis.text.x=element_text(size=12),
+    axis.text.y=element_text(size=12),
+    axis.title.x = element_text(face="bold", size=13),
+    axis.title.y = element_text(face="bold", size=13)
+  )
+
+
+```
+
+
